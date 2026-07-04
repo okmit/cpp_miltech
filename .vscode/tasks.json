@@ -32,6 +32,20 @@
         "panel": "dedicated",
         "clear": true
       }
+    },
+    {
+      // homework_06 перевірка якості коду
+      "label": "Quality: homework_06",
+      "type": "shell",
+      "command": "clang-format -i homework_06/include/ballistics.hpp homework_06/src/ballistics.cpp homework_06/src/main.cpp homework_06/tests/ballistics_tests.cpp && cmake-format -i --config-file=/.cmake-format.json homework_06/CMakeLists.txt && cmake --preset debug && cmake --build --preset debug && ctest --test-dir build/debug --output-on-failure && clang-tidy homework_06/src/ballistics.cpp -p build/debug && clang-tidy homework_06/src/main.cpp -p build/debug && clang-tidy homework_06/tests/ballistics_tests.cpp -p build/debug",
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
     }
   ]
 }
