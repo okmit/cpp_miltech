@@ -1,0 +1,125 @@
+[0.000000] (-) TimerEvent: {}
+[0.000223] (antidrone_turret) JobQueued: {'identifier': 'antidrone_turret', 'dependencies': OrderedDict({'antidrone_turret': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret'})}
+[0.001457] (antidrone_turret) JobStarted: {'identifier': 'antidrone_turret'}
+[0.060644] (antidrone_turret) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/oleg', 'CURSOR_EXTENSION_HOST_ROLE': 'agent-exec', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'USER': 'oleg', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CURSOR_RIPGREP_PATH': '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oleg', 'CHROME_DESKTOP': 'cursor.desktop', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-bf39dac9-3.15-main.sock', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CURSOR_WORKSPACE_LABEL': 'cpp_miltech', 'SYSTEMD_EXEC_PID': '3435', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oleg', 'FORCE_COLOR': '0', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'CURSOR_LAYOUT': 'unifiedAgent', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oleg', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/oleg/.local/bin:/home/oleg/go/bin:/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin:/home/oleg/go/bin:/home/oleg/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin', 'SESSION_MANAGER': 'local/olegK:@/tmp/.ICE-unix/3402,unix/olegK:/tmp/.ICE-unix/3402', 'XDG_MENU_PREFIX': 'gnome-', 'VSCODE_PROCESS_TITLE': 'extension-host (agent-exec) cpp_miltech [2-10]', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0b7f897e_8c9c_4eab_ad74_cae25498d2c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'AGENT_TRANSCRIPTS': '/home/oleg/.cursor/projects/home-oleg-work-rd-cpp-miltech/agent-transcripts', 'CURSOR_AGENT': '1', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SBX_CHROME_API_RQ': '1', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret:/opt/ros/jazzy', 'CURSOR_CLI_MODE': 'local', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'CURSOR_CLI': 'ELECTRON_RUN_AS_NODE=1 "/usr/share/cursor/bin/../cursor" "/usr/share/cursor/bin/../resources/app/out/cli.js"', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/oleg/.config/Cursor/CachedData/a1f686545fd0ce8917bbd2449f733551a9bce420', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CURSOR_CONVERSATION_ID': '883540af-c617-4f5a-a656-9e550c91d193', 'PYTHONPATH': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', '__CURSOR_SANDBOX_ENV_RESTORE': "builtin unset CURSOR_CONVERSATION_ID CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS 2>/dev/null || true; builtin export CURSOR_CONVERSATION_ID='883540af-c617-4f5a-a656-9e550c91d193'", '_ZO_DOCTOR': '0', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'VSCODE_PID': '4258'}), 'shell': False}
+[0.083045] (antidrone_turret) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini\n'}
+[0.083760] (antidrone_turret) StdoutLine: {'line': b'Parse Config file:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini\n'}
+[0.084303] (antidrone_turret) StdoutLine: {'line': b'   Site: olegK\n'}
+[0.084543] (antidrone_turret) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.084799] (antidrone_turret) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.085577] (antidrone_turret) StdoutLine: {'line': b'Create new tag: 20260815-1217 - Experimental\n'}
+[0.085788] (antidrone_turret) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini\n'}
+[0.085959] (antidrone_turret) StdoutLine: {'line': b'Parse Config file:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini\n'}
+[0.086113] (antidrone_turret) StdoutLine: {'line': b'Test project /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret\n'}
+[0.086776] (antidrone_turret) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.086950] (antidrone_turret) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.087120] (antidrone_turret) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.087706] (antidrone_turret) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.088093] (antidrone_turret) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.088404] (antidrone_turret) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.088747] (antidrone_turret) StdoutLine: {'line': b'test 1\n'}
+[0.089056] (antidrone_turret) StdoutLine: {'line': b'    Start 1: provided_logic_test\n'}
+[0.089385] (antidrone_turret) StdoutLine: {'line': b'\n'}
+[0.089722] (antidrone_turret) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml" "--package-name" "antidrone_turret" "--output-file" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/ament_cmake_gtest/provided_logic_test.txt" "--command" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/provided_logic_test" "--gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml"\n'}
+[0.090076] (antidrone_turret) StdoutLine: {'line': b'1: Working Directory: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret\n'}
+[0.090386] (antidrone_turret) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.099460] (-) TimerEvent: {}
+[0.199919] (-) TimerEvent: {}
+[0.267758] (antidrone_turret) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret':\n"}
+[0.268332] (antidrone_turret) StdoutLine: {'line': b'1:  - /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/provided_logic_test --gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml\n'}
+[0.274517] (antidrone_turret) StdoutLine: {'line': b'1: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.275365] (antidrone_turret) StdoutLine: {'line': b'1: [==========] Running 14 tests from 4 test suites.\n'}
+[0.275714] (antidrone_turret) StdoutLine: {'line': b'1: [----------] Global test environment set-up.\n'}
+[0.276001] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from TargetSequenceTest\n'}
+[0.276564] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetSequenceTest.DefaultSamplesMatchHomeworkScenario\n'}
+[0.276853] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetSequenceTest.DefaultSamplesMatchHomeworkScenario (0 ms)\n'}
+[0.277107] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetSequenceTest.StopsWhenRepeatIsDisabled\n'}
+[0.277359] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetSequenceTest.StopsWhenRepeatIsDisabled (0 ms)\n'}
+[0.277628] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetSequenceTest.WrapsWhenRepeatIsEnabled\n'}
+[0.278369] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetSequenceTest.WrapsWhenRepeatIsEnabled (0 ms)\n'}
+[0.278747] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetSequenceTest.SkipMovesToNextVisibleSegment\n'}
+[0.279114] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetSequenceTest.SkipMovesToNextVisibleSegment (0 ms)\n'}
+[0.279298] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from TargetSequenceTest (0 ms total)\n'}
+[0.279446] (antidrone_turret) StdoutLine: {'line': b'1: \n'}
+[0.279591] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 2 tests from TargetTrackSimulationTest\n'}
+[0.279758] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackSimulationTest.AcceptedTriggerSkipsCurrentDrone\n'}
+[0.279893] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackSimulationTest.AcceptedTriggerSkipsCurrentDrone (0 ms)\n'}
+[0.280029] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackSimulationTest.ReachedProtectedZoneWhileReloadingSkipsCurrentDrone\n'}
+[0.280162] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackSimulationTest.ReachedProtectedZoneWhileReloadingSkipsCurrentDrone (0 ms)\n'}
+[0.280300] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 2 tests from TargetTrackSimulationTest (0 ms total)\n'}
+[0.280435] (antidrone_turret) StdoutLine: {'line': b'1: \n'}
+[0.280570] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from TargetTrackLoaderTest\n'}
+[0.281129] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackLoaderTest.LoadsCsvRowsAndSkipsCommentsAndHeader\n'}
+[0.281836] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackLoaderTest.LoadsCsvRowsAndSkipsCommentsAndHeader (0 ms)\n'}
+[0.282154] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackLoaderTest.ReportsInvalidRows\n'}
+[0.282805] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackLoaderTest.ReportsInvalidRows (0 ms)\n'}
+[0.283099] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackLoaderTest.LoadsAllProvidedTracks\n'}
+[0.283365] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackLoaderTest.LoadsAllProvidedTracks (1 ms)\n'}
+[0.283641] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] TargetTrackLoaderTest.LoadsDefaultTracksAsOneSequenceWithGaps\n'}
+[0.283914] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] TargetTrackLoaderTest.LoadsDefaultTracksAsOneSequenceWithGaps (1 ms)\n'}
+[0.284180] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from TargetTrackLoaderTest (4 ms total)\n'}
+[0.284516] (antidrone_turret) StdoutLine: {'line': b'1: \n'}
+[0.284965] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from ActuatorModelTest\n'}
+[0.285322] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] ActuatorModelTest.StartsReady\n'}
+[0.285974] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] ActuatorModelTest.StartsReady (0 ms)\n'}
+[0.286214] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] ActuatorModelTest.AcceptedTriggerMovesToReloading\n'}
+[0.286456] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] ActuatorModelTest.AcceptedTriggerMovesToReloading (0 ms)\n'}
+[0.286758] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] ActuatorModelTest.RejectsTriggerWhileReloading\n'}
+[0.287031] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] ActuatorModelTest.RejectsTriggerWhileReloading (0 ms)\n'}
+[0.287317] (antidrone_turret) StdoutLine: {'line': b'1: [ RUN      ] ActuatorModelTest.MarkReadyAllowsNextTrigger\n'}
+[0.287563] (antidrone_turret) StdoutLine: {'line': b'1: [       OK ] ActuatorModelTest.MarkReadyAllowsNextTrigger (0 ms)\n'}
+[0.287848] (antidrone_turret) StdoutLine: {'line': b'1: [----------] 4 tests from ActuatorModelTest (0 ms total)\n'}
+[0.288064] (antidrone_turret) StdoutLine: {'line': b'1: \n'}
+[0.288217] (antidrone_turret) StdoutLine: {'line': b'1: [----------] Global test environment tear-down\n'}
+[0.288358] (antidrone_turret) StdoutLine: {'line': b'1: [==========] 14 tests from 4 test suites ran. (4 ms total)\n'}
+[0.288494] (antidrone_turret) StdoutLine: {'line': b'1: [  PASSED  ] 14 tests.\n'}
+[0.288662] (antidrone_turret) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.288799] (antidrone_turret) StdoutLine: {'line': b"1: -- run_test.py: inject classname prefix into gtest result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml'\n"}
+[0.288973] (antidrone_turret) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml'\n"}
+[0.299965] (-) TimerEvent: {}
+[0.312441] (antidrone_turret) StdoutLine: {'line': b'1/2 Test #1: provided_logic_test ..............   Passed    0.23 sec\n'}
+[0.312851] (antidrone_turret) StdoutLine: {'line': b'test 2\n'}
+[0.313028] (antidrone_turret) StdoutLine: {'line': b'    Start 2: turret_logic_test\n'}
+[0.313177] (antidrone_turret) StdoutLine: {'line': b'\n'}
+[0.313322] (antidrone_turret) StdoutLine: {'line': b'2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml" "--package-name" "antidrone_turret" "--output-file" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/ament_cmake_gtest/turret_logic_test.txt" "--command" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/turret_logic_test" "--gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml"\n'}
+[0.313497] (antidrone_turret) StdoutLine: {'line': b'2: Working Directory: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret\n'}
+[0.313672] (antidrone_turret) StdoutLine: {'line': b'2: Test timeout computed to be: 60\n'}
+[0.400110] (-) TimerEvent: {}
+[0.486176] (antidrone_turret) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret':\n"}
+[0.486701] (antidrone_turret) StdoutLine: {'line': b'2:  - /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/turret_logic_test --gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml\n'}
+[0.491350] (antidrone_turret) StdoutLine: {'line': b'2: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.491798] (antidrone_turret) StdoutLine: {'line': b'2: [==========] Running 6 tests from 1 test suite.\n'}
+[0.491997] (antidrone_turret) StdoutLine: {'line': b'2: [----------] Global test environment set-up.\n'}
+[0.492138] (antidrone_turret) StdoutLine: {'line': b'2: [----------] 6 tests from TurretLogicTest\n'}
+[0.492294] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.LowConfidenceKeepsIdleAndSkip\n'}
+[0.492715] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.LowConfidenceKeepsIdleAndSkip (0 ms)\n'}
+[0.493080] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.ServoTurnsRightWhenXIsGreaterThanCenter\n'}
+[0.493264] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.ServoTurnsRightWhenXIsGreaterThanCenter (0 ms)\n'}
+[0.493399] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.GimbalGoesUpWhenYIsAboveCenter\n'}
+[0.493767] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.GimbalGoesUpWhenYIsAboveCenter (0 ms)\n'}
+[0.493948] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.CloseTargetAndReadyRequestsTrigger\n'}
+[0.494085] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.CloseTargetAndReadyRequestsTrigger (0 ms)\n'}
+[0.494242] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.CloseTargetWhileReloadingDoesNotTrigger\n'}
+[0.494373] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.CloseTargetWhileReloadingDoesNotTrigger (0 ms)\n'}
+[0.494729] (antidrone_turret) StdoutLine: {'line': b'2: [ RUN      ] TurretLogicTest.FarLockedTargetTracksWithoutTrigger\n'}
+[0.494867] (antidrone_turret) StdoutLine: {'line': b'2: [       OK ] TurretLogicTest.FarLockedTargetTracksWithoutTrigger (0 ms)\n'}
+[0.494996] (antidrone_turret) StdoutLine: {'line': b'2: [----------] 6 tests from TurretLogicTest (0 ms total)\n'}
+[0.495123] (antidrone_turret) StdoutLine: {'line': b'2: \n'}
+[0.495248] (antidrone_turret) StdoutLine: {'line': b'2: [----------] Global test environment tear-down\n'}
+[0.495407] (antidrone_turret) StdoutLine: {'line': b'2: [==========] 6 tests from 1 test suite ran. (0 ms total)\n'}
+[0.495548] (antidrone_turret) StdoutLine: {'line': b'2: [  PASSED  ] 6 tests.\n'}
+[0.495695] (antidrone_turret) StdoutLine: {'line': b'2: -- run_test.py: return code 0\n'}
+[0.495854] (antidrone_turret) StdoutLine: {'line': b"2: -- run_test.py: inject classname prefix into gtest result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml'\n"}
+[0.496005] (antidrone_turret) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml'\n"}
+[0.500238] (-) TimerEvent: {}
+[0.524304] (antidrone_turret) StdoutLine: {'line': b'2/2 Test #2: turret_logic_test ................   Passed    0.21 sec\n'}
+[0.525334] (antidrone_turret) StdoutLine: {'line': b'\n'}
+[0.525533] (antidrone_turret) StdoutLine: {'line': b'100% tests passed, 0 tests failed out of 2\n'}
+[0.525707] (antidrone_turret) StdoutLine: {'line': b'\n'}
+[0.525844] (antidrone_turret) StdoutLine: {'line': b'Label Time Summary:\n'}
+[0.525976] (antidrone_turret) StdoutLine: {'line': b'gtest    =   0.44 sec*proc (2 tests)\n'}
+[0.526112] (antidrone_turret) StdoutLine: {'line': b'\n'}
+[0.526258] (antidrone_turret) StdoutLine: {'line': b'Total Test time (real) =   0.44 sec\n'}
+[0.535871] (antidrone_turret) CommandEnded: {'returncode': 0}
+[0.537541] (antidrone_turret) JobEnded: {'identifier': 'antidrone_turret', 'rc': 0}
+[0.539005] (-) EventReactorShutdown: {}

@@ -1,0 +1,113 @@
+UpdateCTestConfiguration  from :/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini
+Parse Config file:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini
+   Site: olegK
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20260815-1217 - Experimental
+UpdateCTestConfiguration  from :/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini
+Parse Config file:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/CTestConfiguration.ini
+Test project /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: provided_logic_test
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml" "--package-name" "antidrone_turret" "--output-file" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/ament_cmake_gtest/provided_logic_test.txt" "--command" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/provided_logic_test" "--gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml"
+1: Working Directory: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret
+1: Test timeout computed to be: 60
+1: -- run_test.py: invoking following command in '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret':
+1:  - /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/provided_logic_test --gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml
+1: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc
+1: [==========] Running 14 tests from 4 test suites.
+1: [----------] Global test environment set-up.
+1: [----------] 4 tests from TargetSequenceTest
+1: [ RUN      ] TargetSequenceTest.DefaultSamplesMatchHomeworkScenario
+1: [       OK ] TargetSequenceTest.DefaultSamplesMatchHomeworkScenario (0 ms)
+1: [ RUN      ] TargetSequenceTest.StopsWhenRepeatIsDisabled
+1: [       OK ] TargetSequenceTest.StopsWhenRepeatIsDisabled (0 ms)
+1: [ RUN      ] TargetSequenceTest.WrapsWhenRepeatIsEnabled
+1: [       OK ] TargetSequenceTest.WrapsWhenRepeatIsEnabled (0 ms)
+1: [ RUN      ] TargetSequenceTest.SkipMovesToNextVisibleSegment
+1: [       OK ] TargetSequenceTest.SkipMovesToNextVisibleSegment (0 ms)
+1: [----------] 4 tests from TargetSequenceTest (0 ms total)
+1: 
+1: [----------] 2 tests from TargetTrackSimulationTest
+1: [ RUN      ] TargetTrackSimulationTest.AcceptedTriggerSkipsCurrentDrone
+1: [       OK ] TargetTrackSimulationTest.AcceptedTriggerSkipsCurrentDrone (0 ms)
+1: [ RUN      ] TargetTrackSimulationTest.ReachedProtectedZoneWhileReloadingSkipsCurrentDrone
+1: [       OK ] TargetTrackSimulationTest.ReachedProtectedZoneWhileReloadingSkipsCurrentDrone (0 ms)
+1: [----------] 2 tests from TargetTrackSimulationTest (0 ms total)
+1: 
+1: [----------] 4 tests from TargetTrackLoaderTest
+1: [ RUN      ] TargetTrackLoaderTest.LoadsCsvRowsAndSkipsCommentsAndHeader
+1: [       OK ] TargetTrackLoaderTest.LoadsCsvRowsAndSkipsCommentsAndHeader (0 ms)
+1: [ RUN      ] TargetTrackLoaderTest.ReportsInvalidRows
+1: [       OK ] TargetTrackLoaderTest.ReportsInvalidRows (0 ms)
+1: [ RUN      ] TargetTrackLoaderTest.LoadsAllProvidedTracks
+1: [       OK ] TargetTrackLoaderTest.LoadsAllProvidedTracks (1 ms)
+1: [ RUN      ] TargetTrackLoaderTest.LoadsDefaultTracksAsOneSequenceWithGaps
+1: [       OK ] TargetTrackLoaderTest.LoadsDefaultTracksAsOneSequenceWithGaps (1 ms)
+1: [----------] 4 tests from TargetTrackLoaderTest (4 ms total)
+1: 
+1: [----------] 4 tests from ActuatorModelTest
+1: [ RUN      ] ActuatorModelTest.StartsReady
+1: [       OK ] ActuatorModelTest.StartsReady (0 ms)
+1: [ RUN      ] ActuatorModelTest.AcceptedTriggerMovesToReloading
+1: [       OK ] ActuatorModelTest.AcceptedTriggerMovesToReloading (0 ms)
+1: [ RUN      ] ActuatorModelTest.RejectsTriggerWhileReloading
+1: [       OK ] ActuatorModelTest.RejectsTriggerWhileReloading (0 ms)
+1: [ RUN      ] ActuatorModelTest.MarkReadyAllowsNextTrigger
+1: [       OK ] ActuatorModelTest.MarkReadyAllowsNextTrigger (0 ms)
+1: [----------] 4 tests from ActuatorModelTest (0 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 14 tests from 4 test suites ran. (4 ms total)
+1: [  PASSED  ] 14 tests.
+1: -- run_test.py: return code 0
+1: -- run_test.py: inject classname prefix into gtest result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml'
+1: -- run_test.py: verify result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/provided_logic_test.gtest.xml'
+1/2 Test #1: provided_logic_test ..............   Passed    0.23 sec
+test 2
+    Start 2: turret_logic_test
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml" "--package-name" "antidrone_turret" "--output-file" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/ament_cmake_gtest/turret_logic_test.txt" "--command" "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/turret_logic_test" "--gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml"
+2: Working Directory: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret
+2: Test timeout computed to be: 60
+2: -- run_test.py: invoking following command in '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret':
+2:  - /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/turret_logic_test --gtest_output=xml:/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml
+2: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc
+2: [==========] Running 6 tests from 1 test suite.
+2: [----------] Global test environment set-up.
+2: [----------] 6 tests from TurretLogicTest
+2: [ RUN      ] TurretLogicTest.LowConfidenceKeepsIdleAndSkip
+2: [       OK ] TurretLogicTest.LowConfidenceKeepsIdleAndSkip (0 ms)
+2: [ RUN      ] TurretLogicTest.ServoTurnsRightWhenXIsGreaterThanCenter
+2: [       OK ] TurretLogicTest.ServoTurnsRightWhenXIsGreaterThanCenter (0 ms)
+2: [ RUN      ] TurretLogicTest.GimbalGoesUpWhenYIsAboveCenter
+2: [       OK ] TurretLogicTest.GimbalGoesUpWhenYIsAboveCenter (0 ms)
+2: [ RUN      ] TurretLogicTest.CloseTargetAndReadyRequestsTrigger
+2: [       OK ] TurretLogicTest.CloseTargetAndReadyRequestsTrigger (0 ms)
+2: [ RUN      ] TurretLogicTest.CloseTargetWhileReloadingDoesNotTrigger
+2: [       OK ] TurretLogicTest.CloseTargetWhileReloadingDoesNotTrigger (0 ms)
+2: [ RUN      ] TurretLogicTest.FarLockedTargetTracksWithoutTrigger
+2: [       OK ] TurretLogicTest.FarLockedTargetTracksWithoutTrigger (0 ms)
+2: [----------] 6 tests from TurretLogicTest (0 ms total)
+2: 
+2: [----------] Global test environment tear-down
+2: [==========] 6 tests from 1 test suite ran. (0 ms total)
+2: [  PASSED  ] 6 tests.
+2: -- run_test.py: return code 0
+2: -- run_test.py: inject classname prefix into gtest result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml'
+2: -- run_test.py: verify result file '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/test_results/antidrone_turret/turret_logic_test.gtest.xml'
+2/2 Test #2: turret_logic_test ................   Passed    0.21 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Label Time Summary:
+gtest    =   0.44 sec*proc (2 tests)
+
+Total Test time (real) =   0.44 sec

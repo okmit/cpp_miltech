@@ -1,0 +1,1 @@
+/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret/rosidl_generator_cpp/antidrone_turret/srv/detail/trigger_actuator__type_support.hpp
