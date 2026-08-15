@@ -1,0 +1,1091 @@
+[0.000000] (-) TimerEvent: {}
+[0.000194] (antidrone_turret) JobQueued: {'identifier': 'antidrone_turret', 'dependencies': OrderedDict()}
+[0.000391] (antidrone_turret) JobStarted: {'identifier': 'antidrone_turret'}
+[0.015247] (antidrone_turret) JobProgress: {'identifier': 'antidrone_turret', 'progress': 'cmake'}
+[0.016934] (antidrone_turret) Command: {'cmd': ['/usr/bin/cmake', '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/src/antidrone_turret', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret'], 'cwd': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/oleg', 'CURSOR_EXTENSION_HOST_ROLE': 'agent-exec', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'USER': 'oleg', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CURSOR_RIPGREP_PATH': '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oleg', 'CHROME_DESKTOP': 'cursor.desktop', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-bf39dac9-3.15-main.sock', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CURSOR_WORKSPACE_LABEL': 'cpp_miltech', 'SYSTEMD_EXEC_PID': '3435', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oleg', 'FORCE_COLOR': '0', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'CURSOR_LAYOUT': 'unifiedAgent', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oleg', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/oleg/.local/bin:/home/oleg/go/bin:/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin:/home/oleg/go/bin:/home/oleg/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin', 'SESSION_MANAGER': 'local/olegK:@/tmp/.ICE-unix/3402,unix/olegK:/tmp/.ICE-unix/3402', 'XDG_MENU_PREFIX': 'gnome-', 'VSCODE_PROCESS_TITLE': 'extension-host (agent-exec) cpp_miltech [2-10]', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0b7f897e_8c9c_4eab_ad74_cae25498d2c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'AGENT_TRANSCRIPTS': '/home/oleg/.cursor/projects/home-oleg-work-rd-cpp-miltech/agent-transcripts', 'CURSOR_AGENT': '1', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SBX_CHROME_API_RQ': '1', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CURSOR_CLI_MODE': 'local', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'CURSOR_CLI': 'ELECTRON_RUN_AS_NODE=1 "/usr/share/cursor/bin/../cursor" "/usr/share/cursor/bin/../resources/app/out/cli.js"', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/oleg/.config/Cursor/CachedData/a1f686545fd0ce8917bbd2449f733551a9bce420', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CURSOR_CONVERSATION_ID': '883540af-c617-4f5a-a656-9e550c91d193', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', '__CURSOR_SANDBOX_ENV_RESTORE': "builtin unset CURSOR_CONVERSATION_ID CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS 2>/dev/null || true; builtin export CURSOR_CONVERSATION_ID='883540af-c617-4f5a-a656-9e550c91d193'", '_ZO_DOCTOR': '0', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4258'}), 'shell': False}
+[0.097680] (-) TimerEvent: {}
+[0.153445] (antidrone_turret) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.197841] (-) TimerEvent: {}
+[0.283089] (antidrone_turret) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.298019] (-) TimerEvent: {}
+[0.319647] (antidrone_turret) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.398194] (-) TimerEvent: {}
+[0.498610] (-) TimerEvent: {}
+[0.521389] (antidrone_turret) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.544884] (antidrone_turret) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.547878] (antidrone_turret) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.549369] (antidrone_turret) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.569618] (antidrone_turret) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.598745] (-) TimerEvent: {}
+[0.699100] (-) TimerEvent: {}
+[0.799501] (-) TimerEvent: {}
+[0.820952] (antidrone_turret) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.855224] (antidrone_turret) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.856036] (antidrone_turret) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.857767] (antidrone_turret) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.865220] (antidrone_turret) StdoutLine: {'line': b'-- Found ament_cmake_auto: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)\n'}
+[0.899595] (-) TimerEvent: {}
+[0.999894] (-) TimerEvent: {}
+[1.100294] (-) TimerEvent: {}
+[1.200599] (-) TimerEvent: {}
+[1.214306] (antidrone_turret) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.300910] (-) TimerEvent: {}
+[1.398377] (antidrone_turret) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.401062] (-) TimerEvent: {}
+[1.501451] (-) TimerEvent: {}
+[1.601735] (-) TimerEvent: {}
+[1.702088] (-) TimerEvent: {}
+[1.703524] (antidrone_turret) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.802355] (-) TimerEvent: {}
+[1.839938] (antidrone_turret) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.902646] (-) TimerEvent: {}
+[1.934640] (antidrone_turret) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[2.002815] (-) TimerEvent: {}
+[2.103141] (-) TimerEvent: {}
+[2.127920] (antidrone_turret) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[2.133177] (antidrone_turret) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.203339] (-) TimerEvent: {}
+[2.303625] (-) TimerEvent: {}
+[2.337763] (antidrone_turret) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.389471] (antidrone_turret) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.403766] (-) TimerEvent: {}
+[2.447748] (antidrone_turret) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.503944] (-) TimerEvent: {}
+[2.604319] (-) TimerEvent: {}
+[2.704735] (-) TimerEvent: {}
+[2.805006] (-) TimerEvent: {}
+[2.905281] (-) TimerEvent: {}
+[3.005616] (-) TimerEvent: {}
+[3.105865] (-) TimerEvent: {}
+[3.206161] (-) TimerEvent: {}
+[3.306681] (-) TimerEvent: {}
+[3.407073] (-) TimerEvent: {}
+[3.507348] (-) TimerEvent: {}
+[3.607637] (-) TimerEvent: {}
+[3.707918] (-) TimerEvent: {}
+[3.808197] (-) TimerEvent: {}
+[3.853585] (antidrone_turret) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[3.908380] (-) TimerEvent: {}
+[4.008689] (-) TimerEvent: {}
+[4.109004] (-) TimerEvent: {}
+[4.209364] (-) TimerEvent: {}
+[4.309884] (-) TimerEvent: {}
+[4.410350] (-) TimerEvent: {}
+[4.510776] (-) TimerEvent: {}
+[4.611092] (-) TimerEvent: {}
+[4.711472] (-) TimerEvent: {}
+[4.812553] (-) TimerEvent: {}
+[4.821374] (antidrone_turret) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.912706] (-) TimerEvent: {}
+[5.013032] (-) TimerEvent: {}
+[5.113482] (-) TimerEvent: {}
+[5.213797] (-) TimerEvent: {}
+[5.314159] (-) TimerEvent: {}
+[5.414623] (-) TimerEvent: {}
+[5.514999] (-) TimerEvent: {}
+[5.615366] (-) TimerEvent: {}
+[5.715716] (-) TimerEvent: {}
+[5.816049] (-) TimerEvent: {}
+[5.916480] (-) TimerEvent: {}
+[6.008221] (antidrone_turret) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.012990] (antidrone_turret) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[6.016750] (-) TimerEvent: {}
+[6.117027] (-) TimerEvent: {}
+[6.217444] (-) TimerEvent: {}
+[6.303212] (antidrone_turret) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[6.317583] (-) TimerEvent: {}
+[6.417841] (-) TimerEvent: {}
+[6.518147] (-) TimerEvent: {}
+[6.618448] (-) TimerEvent: {}
+[6.718700] (-) TimerEvent: {}
+[6.819005] (-) TimerEvent: {}
+[6.919378] (-) TimerEvent: {}
+[7.019639] (-) TimerEvent: {}
+[7.119877] (-) TimerEvent: {}
+[7.191942] (antidrone_turret) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[7.220040] (-) TimerEvent: {}
+[7.320311] (-) TimerEvent: {}
+[7.332808] (antidrone_turret) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[7.353490] (antidrone_turret) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[7.359185] (antidrone_turret) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[7.420504] (-) TimerEvent: {}
+[7.520810] (-) TimerEvent: {}
+[7.541402] (antidrone_turret) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[7.543480] (antidrone_turret) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[7.568449] (antidrone_turret) StdoutLine: {'line': b'-- Configuring done (7.5s)\n'}
+[7.620951] (-) TimerEvent: {}
+[7.719561] (antidrone_turret) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[7.721032] (-) TimerEvent: {}
+[7.762001] (antidrone_turret) StdoutLine: {'line': b'-- Build files have been written to: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret\n'}
+[7.791210] (antidrone_turret) CommandEnded: {'returncode': 0}
+[7.792654] (antidrone_turret) JobProgress: {'identifier': 'antidrone_turret', 'progress': 'build'}
+[7.794334] (antidrone_turret) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', '--', '-j12', '-l12'], 'cwd': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/oleg', 'CURSOR_EXTENSION_HOST_ROLE': 'agent-exec', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'USER': 'oleg', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CURSOR_RIPGREP_PATH': '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oleg', 'CHROME_DESKTOP': 'cursor.desktop', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-bf39dac9-3.15-main.sock', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CURSOR_WORKSPACE_LABEL': 'cpp_miltech', 'SYSTEMD_EXEC_PID': '3435', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oleg', 'FORCE_COLOR': '0', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'CURSOR_LAYOUT': 'unifiedAgent', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oleg', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/oleg/.local/bin:/home/oleg/go/bin:/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin:/home/oleg/go/bin:/home/oleg/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin', 'SESSION_MANAGER': 'local/olegK:@/tmp/.ICE-unix/3402,unix/olegK:/tmp/.ICE-unix/3402', 'XDG_MENU_PREFIX': 'gnome-', 'VSCODE_PROCESS_TITLE': 'extension-host (agent-exec) cpp_miltech [2-10]', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0b7f897e_8c9c_4eab_ad74_cae25498d2c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'AGENT_TRANSCRIPTS': '/home/oleg/.cursor/projects/home-oleg-work-rd-cpp-miltech/agent-transcripts', 'CURSOR_AGENT': '1', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SBX_CHROME_API_RQ': '1', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CURSOR_CLI_MODE': 'local', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'CURSOR_CLI': 'ELECTRON_RUN_AS_NODE=1 "/usr/share/cursor/bin/../cursor" "/usr/share/cursor/bin/../resources/app/out/cli.js"', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/oleg/.config/Cursor/CachedData/a1f686545fd0ce8917bbd2449f733551a9bce420', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CURSOR_CONVERSATION_ID': '883540af-c617-4f5a-a656-9e550c91d193', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', '__CURSOR_SANDBOX_ENV_RESTORE': "builtin unset CURSOR_CONVERSATION_ID CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS 2>/dev/null || true; builtin export CURSOR_CONVERSATION_ID='883540af-c617-4f5a-a656-9e550c91d193'", '_ZO_DOCTOR': '0', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4258'}), 'shell': False}
+[7.821370] (-) TimerEvent: {}
+[7.921707] (-) TimerEvent: {}
+[7.924351] (antidrone_turret) StdoutLine: {'line': b'[  1%] Generating Rust code for ROS interfaces\n'}
+[7.927700] (antidrone_turret) StdoutLine: {'line': b'[  3%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n'}
+[7.928268] (antidrone_turret) StdoutLine: {'line': b'[  3%] Generating type hashes for ROS interfaces\n'}
+[7.934847] (antidrone_turret) StdoutLine: {'line': b'[  4%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n'}
+[7.940796] (antidrone_turret) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_symlink_antidrone_turret\n'}
+[8.021908] (-) TimerEvent: {}
+[8.122264] (-) TimerEvent: {}
+[8.222620] (-) TimerEvent: {}
+[8.322980] (-) TimerEvent: {}
+[8.423363] (-) TimerEvent: {}
+[8.523692] (-) TimerEvent: {}
+[8.623995] (-) TimerEvent: {}
+[8.649982] (antidrone_turret) StdoutLine: {'line': b'running egg_info\n'}
+[8.652920] (antidrone_turret) StdoutLine: {'line': b'creating antidrone_turret.egg-info\n'}
+[8.715950] (antidrone_turret) StdoutLine: {'line': b'writing antidrone_turret.egg-info/PKG-INFO\n'}
+[8.716783] (antidrone_turret) StdoutLine: {'line': b'writing dependency_links to antidrone_turret.egg-info/dependency_links.txt\n'}
+[8.717753] (antidrone_turret) StdoutLine: {'line': b'writing top-level names to antidrone_turret.egg-info/top_level.txt\n'}
+[8.718457] (antidrone_turret) StdoutLine: {'line': b"writing manifest file 'antidrone_turret.egg-info/SOURCES.txt'\n"}
+[8.724194] (-) TimerEvent: {}
+[8.824584] (-) TimerEvent: {}
+[8.879040] (antidrone_turret) StdoutLine: {'line': b'[  4%] Built target antidrone_turret__rosidl_generator_type_description\n'}
+[8.912565] (antidrone_turret) StdoutLine: {'line': b'[  5%] Generating C code for ROS interfaces\n'}
+[8.924809] (-) TimerEvent: {}
+[8.941544] (antidrone_turret) StdoutLine: {'line': b"reading manifest file 'antidrone_turret.egg-info/SOURCES.txt'\n"}
+[8.943897] (antidrone_turret) StdoutLine: {'line': b"writing manifest file 'antidrone_turret.egg-info/SOURCES.txt'\n"}
+[8.945254] (antidrone_turret) StdoutLine: {'line': b'[  5%] Built target antidrone_turret__rs\n'}
+[8.945741] (antidrone_turret) StdoutLine: {'line': b'[  6%] Generating C++ code for ROS interfaces\n'}
+[9.024986] (-) TimerEvent: {}
+[9.057948] (antidrone_turret) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_antidrone_turret_egg\n'}
+[9.125136] (-) TimerEvent: {}
+[9.225453] (-) TimerEvent: {}
+[9.325820] (-) TimerEvent: {}
+[9.426145] (-) TimerEvent: {}
+[9.526531] (-) TimerEvent: {}
+[9.626883] (-) TimerEvent: {}
+[9.727226] (-) TimerEvent: {}
+[9.827640] (-) TimerEvent: {}
+[9.928162] (-) TimerEvent: {}
+[10.028571] (-) TimerEvent: {}
+[10.129019] (-) TimerEvent: {}
+[10.232375] (-) TimerEvent: {}
+[10.332751] (-) TimerEvent: {}
+[10.374717] (antidrone_turret) StdoutLine: {'line': b'[  6%] Built target antidrone_turret__cpp\n'}
+[10.432892] (-) TimerEvent: {}
+[10.533231] (-) TimerEvent: {}
+[10.555769] (antidrone_turret) StdoutLine: {'line': b'[  7%] Linking CXX static library libgtest_main.a\n'}
+[10.633478] (-) TimerEvent: {}
+[10.736581] (-) TimerEvent: {}
+[10.749840] (antidrone_turret) StdoutLine: {'line': b'[  8%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__functions.c.o\n'}
+[10.750351] (antidrone_turret) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__functions.c.o\n'}
+[10.750620] (antidrone_turret) StdoutLine: {'line': b'[ 10%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__type_support.c.o\n'}
+[10.751046] (antidrone_turret) StdoutLine: {'line': b'[ 11%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__description.c.o\n'}
+[10.753539] (antidrone_turret) StdoutLine: {'line': b'[ 12%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__type_support.c.o\n'}
+[10.754001] (antidrone_turret) StdoutLine: {'line': b'[ 13%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__description.c.o\n'}
+[10.754233] (antidrone_turret) StdoutLine: {'line': b'[ 14%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__functions.c.o\n'}
+[10.754872] (antidrone_turret) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__description.c.o\n'}
+[10.775941] (antidrone_turret) StdoutLine: {'line': b'[ 16%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__description.c.o\n'}
+[10.776481] (antidrone_turret) StdoutLine: {'line': b'[ 16%] Built target gtest_main\n'}
+[10.781807] (antidrone_turret) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__type_support.c.o\n'}
+[10.840007] (-) TimerEvent: {}
+[10.846007] (antidrone_turret) StdoutLine: {'line': b'[ 18%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__functions.c.o\n'}
+[10.855639] (antidrone_turret) StdoutLine: {'line': b'[ 19%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__type_support.c.o\n'}
+[10.861024] (antidrone_turret) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__description.c.o\n'}
+[10.880613] (antidrone_turret) StdoutLine: {'line': b'[ 21%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__functions.c.o\n'}
+[10.881635] (antidrone_turret) StdoutLine: {'line': b'[ 22%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__type_support.c.o\n'}
+[10.890639] (antidrone_turret) StdoutLine: {'line': b'[ 23%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__description.c.o\n'}
+[10.917610] (antidrone_turret) StdoutLine: {'line': b'[ 24%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__functions.c.o\n'}
+[10.928807] (antidrone_turret) StdoutLine: {'line': b'[ 25%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__type_support.c.o\n'}
+[10.940134] (-) TimerEvent: {}
+[11.040491] (-) TimerEvent: {}
+[11.140084] (antidrone_turret) StdoutLine: {'line': b'[ 26%] Linking C shared library libantidrone_turret__rosidl_generator_c.so\n'}
+[11.140787] (-) TimerEvent: {}
+[11.241058] (-) TimerEvent: {}
+[11.271163] (antidrone_turret) StdoutLine: {'line': b'[ 26%] Built target antidrone_turret__rosidl_generator_c\n'}
+[11.310810] (antidrone_turret) StdoutLine: {'line': b'[ 29%] Generating C++ type support dispatch for ROS interfaces\n'}
+[11.311928] (antidrone_turret) StdoutLine: {'line': b'[ 28%] Generating C type support for eProsima Fast-RTPS\n'}
+[11.312307] (antidrone_turret) StdoutLine: {'line': b'[ 30%] Generating C introspection for ROS interfaces\n'}
+[11.312671] (antidrone_turret) StdoutLine: {'line': b'[ 30%] Generating C type support dispatch for ROS interfaces\n'}
+[11.313028] (antidrone_turret) StdoutLine: {'line': b'[ 31%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[11.313310] (antidrone_turret) StdoutLine: {'line': b'[ 32%] Generating C++ introspection for ROS interfaces\n'}
+[11.341511] (-) TimerEvent: {}
+[11.441847] (-) TimerEvent: {}
+[11.542147] (-) TimerEvent: {}
+[11.642494] (-) TimerEvent: {}
+[11.742822] (-) TimerEvent: {}
+[11.843591] (-) TimerEvent: {}
+[11.943946] (-) TimerEvent: {}
+[12.046474] (-) TimerEvent: {}
+[12.146818] (-) TimerEvent: {}
+[12.247235] (-) TimerEvent: {}
+[12.347596] (-) TimerEvent: {}
+[12.448083] (-) TimerEvent: {}
+[12.511183] (antidrone_turret) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/actuator_status__type_support.cpp.o\n'}
+[12.511706] (antidrone_turret) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/turret_status__type_support.cpp.o\n'}
+[12.548275] (-) TimerEvent: {}
+[12.558613] (antidrone_turret) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/target__type_support.cpp.o\n'}
+[12.577463] (antidrone_turret) StdoutLine: {'line': b'[ 35%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/gimbal_command__type_support.cpp.o\n'}
+[12.577948] (antidrone_turret) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/servo_command__type_support.cpp.o\n'}
+[12.578206] (antidrone_turret) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/srv/trigger_actuator__type_support.cpp.o\n'}
+[12.648583] (-) TimerEvent: {}
+[12.753530] (-) TimerEvent: {}
+[12.779029] (antidrone_turret) StdoutLine: {'line': b'[ 38%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/target__type_support.cpp.o\n'}
+[12.854233] (-) TimerEvent: {}
+[12.910177] (antidrone_turret) StdoutLine: {'line': b'[ 39%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/actuator_status__type_support.cpp.o\n'}
+[12.938798] (antidrone_turret) StdoutLine: {'line': b'[ 40%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_c.so\n'}
+[12.954391] (-) TimerEvent: {}
+[12.960519] (antidrone_turret) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/gimbal_command__type_support.cpp.o\n'}
+[12.995540] (antidrone_turret) StdoutLine: {'line': b'[ 42%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/turret_status__type_support.cpp.o\n'}
+[13.011675] (antidrone_turret) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/target__type_support.cpp.o\n'}
+[13.012164] (antidrone_turret) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/servo_command__type_support.cpp.o\n'}
+[13.037513] (antidrone_turret) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/srv/trigger_actuator__type_support.cpp.o\n'}
+[13.057622] (-) TimerEvent: {}
+[13.159561] (-) TimerEvent: {}
+[13.248290] (antidrone_turret) StdoutLine: {'line': b'[ 45%] Built target antidrone_turret__rosidl_typesupport_c\n'}
+[13.263635] (-) TimerEvent: {}
+[13.305155] (antidrone_turret) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/actuator_status__type_support.cpp.o\n'}
+[13.363796] (-) TimerEvent: {}
+[13.464229] (-) TimerEvent: {}
+[13.520553] (antidrone_turret) StdoutLine: {'line': b'[ 47%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/target__type_support.c.o\n'}
+[13.564406] (-) TimerEvent: {}
+[13.655439] (antidrone_turret) StdoutLine: {'line': b'[ 48%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/actuator_status__type_support.c.o\n'}
+[13.664607] (-) TimerEvent: {}
+[13.767564] (-) TimerEvent: {}
+[13.786996] (antidrone_turret) StdoutLine: {'line': b'[ 49%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/gimbal_command__type_support.c.o\n'}
+[13.867775] (-) TimerEvent: {}
+[13.907676] (antidrone_turret) StdoutLine: {'line': b'[ 49%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/servo_command__type_support.c.o\n'}
+[13.945715] (antidrone_turret) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/target__type_support.cpp.o\n'}
+[13.968919] (-) TimerEvent: {}
+[14.016564] (antidrone_turret) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/target__type_support_c.cpp.o\n'}
+[14.034566] (antidrone_turret) StdoutLine: {'line': b'[ 52%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/turret_status__type_support.c.o\n'}
+[14.071185] (-) TimerEvent: {}
+[14.171560] (-) TimerEvent: {}
+[14.271941] (-) TimerEvent: {}
+[14.349084] (antidrone_turret) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/gimbal_command__type_support.cpp.o\n'}
+[14.372236] (-) TimerEvent: {}
+[14.414844] (antidrone_turret) StdoutLine: {'line': b'[ 54%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/srv/detail/trigger_actuator__type_support.c.o\n'}
+[14.472451] (-) TimerEvent: {}
+[14.572810] (-) TimerEvent: {}
+[14.593151] (antidrone_turret) StdoutLine: {'line': b'[ 55%] Linking C shared library libantidrone_turret__rosidl_typesupport_introspection_c.so\n'}
+[14.673352] (-) TimerEvent: {}
+[14.736574] (antidrone_turret) StdoutLine: {'line': b'[ 55%] Built target antidrone_turret__rosidl_typesupport_introspection_c\n'}
+[14.749615] (antidrone_turret) StdoutLine: {'line': b'[ 56%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/actuator_status__type_support_c.cpp.o\n'}
+[14.758396] (antidrone_turret) StdoutLine: {'line': b'[ 57%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/actuator_status__type_support.cpp.o\n'}
+[14.777551] (-) TimerEvent: {}
+[14.804655] (antidrone_turret) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/servo_command__type_support.cpp.o\n'}
+[14.846491] (antidrone_turret) StdoutLine: {'line': b'[ 59%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/turret_status__type_support.cpp.o\n'}
+[14.877743] (-) TimerEvent: {}
+[14.978095] (-) TimerEvent: {}
+[15.078492] (-) TimerEvent: {}
+[15.178864] (-) TimerEvent: {}
+[15.279228] (-) TimerEvent: {}
+[15.379581] (-) TimerEvent: {}
+[15.479965] (-) TimerEvent: {}
+[15.491456] (antidrone_turret) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/gimbal_command__type_support_c.cpp.o\n'}
+[15.580605] (-) TimerEvent: {}
+[15.652011] (antidrone_turret) StdoutLine: {'line': b'[ 61%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/gimbal_command__type_support.cpp.o\n'}
+[15.681593] (-) TimerEvent: {}
+[15.782129] (-) TimerEvent: {}
+[15.846531] (antidrone_turret) StdoutLine: {'line': b'[ 62%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_cpp.so\n'}
+[15.882258] (-) TimerEvent: {}
+[15.983580] (-) TimerEvent: {}
+[16.024440] (antidrone_turret) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/servo_command__type_support_c.cpp.o\n'}
+[16.044942] (antidrone_turret) StdoutLine: {'line': b'[ 64%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/servo_command__type_support.cpp.o\n'}
+[16.084560] (-) TimerEvent: {}
+[16.154582] (antidrone_turret) StdoutLine: {'line': b'[ 65%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/turret_status__type_support.cpp.o\n'}
+[16.184926] (-) TimerEvent: {}
+[16.288581] (-) TimerEvent: {}
+[16.313866] (antidrone_turret) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/srv/detail/trigger_actuator__type_support.cpp.o\n'}
+[16.335606] (antidrone_turret) StdoutLine: {'line': b'[ 67%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/srv/detail/dds_fastrtps/trigger_actuator__type_support.cpp.o\n'}
+[16.386082] (antidrone_turret) StdoutLine: {'line': b'[ 67%] Built target antidrone_turret__rosidl_typesupport_cpp\n'}
+[16.389051] (-) TimerEvent: {}
+[16.489614] (-) TimerEvent: {}
+[16.563690] (antidrone_turret) StdoutLine: {'line': b'[ 68%] Building CXX object CMakeFiles/target_track_publisher_node.dir/src/target_track_publisher_node.cpp.o\n'}
+[16.589840] (-) TimerEvent: {}
+[16.691397] (-) TimerEvent: {}
+[16.719292] (antidrone_turret) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/turret_status__type_support_c.cpp.o\n'}
+[16.791573] (-) TimerEvent: {}
+[16.891892] (-) TimerEvent: {}
+[16.904528] (antidrone_turret) StdoutLine: {'line': b'[ 69%] Building CXX object CMakeFiles/actuator_node.dir/src/actuator_node.cpp.o\n'}
+[16.965502] (antidrone_turret) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/srv/detail/trigger_actuator__type_support_c.cpp.o\n'}
+[16.992528] (-) TimerEvent: {}
+[17.097788] (-) TimerEvent: {}
+[17.198239] (-) TimerEvent: {}
+[17.301147] (-) TimerEvent: {}
+[17.406294] (-) TimerEvent: {}
+[17.506726] (-) TimerEvent: {}
+[17.594649] (antidrone_turret) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/turret_controller_node.dir/src/turret_controller_node.cpp.o\n'}
+[17.606888] (-) TimerEvent: {}
+[17.709744] (-) TimerEvent: {}
+[17.811662] (-) TimerEvent: {}
+[17.870485] (antidrone_turret) StdoutLine: {'line': b'[ 72%] Building CXX object CMakeFiles/gimbal_driver_node.dir/src/gimbal_driver_node.cpp.o\n'}
+[17.917534] (-) TimerEvent: {}
+[17.945776] (antidrone_turret) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/yaw_servo_driver_node.dir/src/yaw_servo_driver_node.cpp.o\n'}
+[18.020862] (-) TimerEvent: {}
+[18.125883] (-) TimerEvent: {}
+[18.231094] (-) TimerEvent: {}
+[18.331530] (-) TimerEvent: {}
+[18.360735] (antidrone_turret) StdoutLine: {'line': b'[ 74%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_introspection_cpp.so\n'}
+[18.432544] (-) TimerEvent: {}
+[18.532894] (-) TimerEvent: {}
+[18.638202] (-) TimerEvent: {}
+[18.687876] (antidrone_turret) StdoutLine: {'line': b'[ 74%] Built target antidrone_turret__rosidl_typesupport_introspection_cpp\n'}
+[18.738367] (-) TimerEvent: {}
+[18.838755] (-) TimerEvent: {}
+[18.939164] (-) TimerEvent: {}
+[19.041560] (-) TimerEvent: {}
+[19.045218] (antidrone_turret) StdoutLine: {'line': b'[ 75%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_fastrtps_c.so\n'}
+[19.078865] (antidrone_turret) StdoutLine: {'line': b'[ 76%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so\n'}
+[19.141779] (-) TimerEvent: {}
+[19.238861] (antidrone_turret) StdoutLine: {'line': b'[ 76%] Built target antidrone_turret__rosidl_typesupport_fastrtps_c\n'}
+[19.242133] (-) TimerEvent: {}
+[19.342545] (-) TimerEvent: {}
+[19.390927] (antidrone_turret) StdoutLine: {'line': b'[ 76%] Built target antidrone_turret__rosidl_typesupport_fastrtps_cpp\n'}
+[19.442723] (-) TimerEvent: {}
+[19.468008] (antidrone_turret) StdoutLine: {'line': b'[ 76%] Built target antidrone_turret\n'}
+[19.543929] (antidrone_turret) StdoutLine: {'line': b'[ 77%] Generating Python code for ROS interfaces\n'}
+[19.544560] (-) TimerEvent: {}
+[19.644970] (-) TimerEvent: {}
+[19.745858] (-) TimerEvent: {}
+[19.846247] (-) TimerEvent: {}
+[19.946947] (-) TimerEvent: {}
+[20.047499] (-) TimerEvent: {}
+[20.147969] (-) TimerEvent: {}
+[20.248327] (-) TimerEvent: {}
+[20.348869] (-) TimerEvent: {}
+[20.449255] (-) TimerEvent: {}
+[20.549563] (-) TimerEvent: {}
+[20.649868] (-) TimerEvent: {}
+[20.750227] (-) TimerEvent: {}
+[20.850699] (-) TimerEvent: {}
+[20.951104] (-) TimerEvent: {}
+[21.051467] (-) TimerEvent: {}
+[21.151932] (-) TimerEvent: {}
+[21.252277] (-) TimerEvent: {}
+[21.352628] (-) TimerEvent: {}
+[21.452989] (-) TimerEvent: {}
+[21.553394] (-) TimerEvent: {}
+[21.653811] (-) TimerEvent: {}
+[21.754196] (-) TimerEvent: {}
+[21.854538] (-) TimerEvent: {}
+[21.954886] (-) TimerEvent: {}
+[22.055443] (-) TimerEvent: {}
+[22.156735] (-) TimerEvent: {}
+[22.257129] (-) TimerEvent: {}
+[22.290857] (antidrone_turret) StdoutLine: {'line': b'[ 77%] Built target antidrone_turret__py\n'}
+[22.355943] (antidrone_turret) StdoutLine: {'line': b'[ 78%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_target_s.c.o\n'}
+[22.356627] (antidrone_turret) StdoutLine: {'line': b'[ 79%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_gimbal_command_s.c.o\n'}
+[22.357916] (-) TimerEvent: {}
+[22.379535] (antidrone_turret) StdoutLine: {'line': b'[ 80%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_actuator_status_s.c.o\n'}
+[22.380211] (antidrone_turret) StdoutLine: {'line': b'[ 81%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_servo_command_s.c.o\n'}
+[22.384726] (antidrone_turret) StdoutLine: {'line': b'[ 82%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/srv/_trigger_actuator_s.c.o\n'}
+[22.406718] (antidrone_turret) StdoutLine: {'line': b'[ 83%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_turret_status_s.c.o\n'}
+[22.464857] (-) TimerEvent: {}
+[22.566801] (-) TimerEvent: {}
+[22.667235] (-) TimerEvent: {}
+[22.767572] (-) TimerEvent: {}
+[22.870111] (-) TimerEvent: {}
+[22.970703] (-) TimerEvent: {}
+[23.071165] (-) TimerEvent: {}
+[23.082193] (antidrone_turret) StdoutLine: {'line': b'[ 84%] Linking C shared library libantidrone_turret__rosidl_generator_py.so\n'}
+[23.171363] (-) TimerEvent: {}
+[23.242900] (antidrone_turret) StdoutLine: {'line': b'[ 84%] Built target antidrone_turret__rosidl_generator_py\n'}
+[23.271591] (-) TimerEvent: {}
+[23.314546] (antidrone_turret) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_c.c.o\n'}
+[23.326397] (antidrone_turret) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[23.327019] (antidrone_turret) StdoutLine: {'line': b'[ 86%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[23.372080] (-) TimerEvent: {}
+[23.472435] (-) TimerEvent: {}
+[23.573552] (-) TimerEvent: {}
+[23.673892] (-) TimerEvent: {}
+[23.774358] (-) TimerEvent: {}
+[23.875572] (-) TimerEvent: {}
+[23.879351] (antidrone_turret) StdoutLine: {'line': b'[ 88%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so\n'}
+[23.907317] (antidrone_turret) StdoutLine: {'line': b'[ 89%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so\n'}
+[23.917109] (antidrone_turret) StdoutLine: {'line': b'[ 90%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so\n'}
+[23.976612] (-) TimerEvent: {}
+[24.077134] (-) TimerEvent: {}
+[24.148989] (antidrone_turret) StdoutLine: {'line': b'[ 90%] Built target antidrone_turret_s__rosidl_typesupport_introspection_c\n'}
+[24.150833] (antidrone_turret) StdoutLine: {'line': b'[ 90%] Built target antidrone_turret_s__rosidl_typesupport_fastrtps_c\n'}
+[24.167331] (antidrone_turret) StdoutLine: {'line': b'[ 90%] Built target antidrone_turret_s__rosidl_typesupport_c\n'}
+[24.177367] (-) TimerEvent: {}
+[24.277772] (-) TimerEvent: {}
+[24.378648] (-) TimerEvent: {}
+[24.480067] (-) TimerEvent: {}
+[24.580809] (-) TimerEvent: {}
+[24.681160] (-) TimerEvent: {}
+[24.781513] (-) TimerEvent: {}
+[24.881867] (-) TimerEvent: {}
+[24.982271] (-) TimerEvent: {}
+[25.082942] (-) TimerEvent: {}
+[25.183369] (-) TimerEvent: {}
+[25.283723] (-) TimerEvent: {}
+[25.384080] (-) TimerEvent: {}
+[25.484471] (-) TimerEvent: {}
+[25.584810] (-) TimerEvent: {}
+[25.685223] (-) TimerEvent: {}
+[25.785597] (-) TimerEvent: {}
+[25.885935] (-) TimerEvent: {}
+[25.986288] (-) TimerEvent: {}
+[26.086659] (-) TimerEvent: {}
+[26.187010] (-) TimerEvent: {}
+[26.287408] (-) TimerEvent: {}
+[26.387809] (-) TimerEvent: {}
+[26.488185] (-) TimerEvent: {}
+[26.588599] (-) TimerEvent: {}
+[26.688951] (-) TimerEvent: {}
+[26.791572] (-) TimerEvent: {}
+[26.891958] (-) TimerEvent: {}
+[26.992318] (-) TimerEvent: {}
+[27.092720] (-) TimerEvent: {}
+[27.193154] (-) TimerEvent: {}
+[27.293842] (-) TimerEvent: {}
+[27.394403] (-) TimerEvent: {}
+[27.494826] (-) TimerEvent: {}
+[27.595408] (-) TimerEvent: {}
+[27.695828] (-) TimerEvent: {}
+[27.796277] (-) TimerEvent: {}
+[27.896898] (-) TimerEvent: {}
+[27.997447] (-) TimerEvent: {}
+[28.100932] (-) TimerEvent: {}
+[28.201298] (-) TimerEvent: {}
+[28.245502] (antidrone_turret) StdoutLine: {'line': b'[ 91%] Linking CXX static library libgtest.a\n'}
+[28.301489] (-) TimerEvent: {}
+[28.401828] (-) TimerEvent: {}
+[28.502195] (-) TimerEvent: {}
+[28.523638] (antidrone_turret) StdoutLine: {'line': b'[ 91%] Built target gtest\n'}
+[28.583162] (antidrone_turret) StdoutLine: {'line': b'[ 92%] Building CXX object CMakeFiles/provided_logic_test.dir/test/provided_logic_test.cpp.o\n'}
+[28.587966] (antidrone_turret) StdoutLine: {'line': b'[ 93%] Building CXX object CMakeFiles/turret_logic_test.dir/test/turret_logic_test.cpp.o\n'}
+[28.602354] (-) TimerEvent: {}
+[28.702722] (-) TimerEvent: {}
+[28.803071] (-) TimerEvent: {}
+[28.903461] (-) TimerEvent: {}
+[29.003862] (-) TimerEvent: {}
+[29.104580] (-) TimerEvent: {}
+[29.204947] (-) TimerEvent: {}
+[29.305504] (-) TimerEvent: {}
+[29.406647] (-) TimerEvent: {}
+[29.507042] (-) TimerEvent: {}
+[29.608195] (-) TimerEvent: {}
+[29.708582] (-) TimerEvent: {}
+[29.809167] (-) TimerEvent: {}
+[29.909702] (-) TimerEvent: {}
+[30.010049] (-) TimerEvent: {}
+[30.111577] (-) TimerEvent: {}
+[30.211950] (-) TimerEvent: {}
+[30.312591] (-) TimerEvent: {}
+[30.413568] (-) TimerEvent: {}
+[30.513915] (-) TimerEvent: {}
+[30.617044] (-) TimerEvent: {}
+[30.717686] (-) TimerEvent: {}
+[30.818005] (-) TimerEvent: {}
+[30.918347] (-) TimerEvent: {}
+[31.018757] (-) TimerEvent: {}
+[31.119125] (-) TimerEvent: {}
+[31.219522] (-) TimerEvent: {}
+[31.319929] (-) TimerEvent: {}
+[31.420281] (-) TimerEvent: {}
+[31.520735] (-) TimerEvent: {}
+[31.621097] (-) TimerEvent: {}
+[31.721510] (-) TimerEvent: {}
+[31.821990] (-) TimerEvent: {}
+[31.922337] (-) TimerEvent: {}
+[32.022787] (-) TimerEvent: {}
+[32.123219] (-) TimerEvent: {}
+[32.223549] (-) TimerEvent: {}
+[32.323892] (-) TimerEvent: {}
+[32.424226] (-) TimerEvent: {}
+[32.525689] (-) TimerEvent: {}
+[32.626066] (-) TimerEvent: {}
+[32.726412] (-) TimerEvent: {}
+[32.826927] (-) TimerEvent: {}
+[32.927454] (-) TimerEvent: {}
+[32.997898] (antidrone_turret) StdoutLine: {'line': b'[ 94%] Linking CXX executable turret_logic_test\n'}
+[33.028145] (-) TimerEvent: {}
+[33.128936] (-) TimerEvent: {}
+[33.229517] (-) TimerEvent: {}
+[33.329916] (-) TimerEvent: {}
+[33.430323] (-) TimerEvent: {}
+[33.483335] (antidrone_turret) StdoutLine: {'line': b'[ 94%] Built target turret_logic_test\n'}
+[33.530726] (-) TimerEvent: {}
+[33.631303] (-) TimerEvent: {}
+[33.731856] (-) TimerEvent: {}
+[33.832328] (-) TimerEvent: {}
+[33.932745] (-) TimerEvent: {}
+[34.033080] (-) TimerEvent: {}
+[34.133517] (-) TimerEvent: {}
+[34.233810] (-) TimerEvent: {}
+[34.334151] (-) TimerEvent: {}
+[34.434531] (-) TimerEvent: {}
+[34.534902] (-) TimerEvent: {}
+[34.635282] (-) TimerEvent: {}
+[34.735610] (-) TimerEvent: {}
+[34.835939] (-) TimerEvent: {}
+[34.936255] (-) TimerEvent: {}
+[35.036632] (-) TimerEvent: {}
+[35.137015] (-) TimerEvent: {}
+[35.237344] (-) TimerEvent: {}
+[35.337678] (-) TimerEvent: {}
+[35.438023] (-) TimerEvent: {}
+[35.538432] (-) TimerEvent: {}
+[35.638796] (-) TimerEvent: {}
+[35.739194] (-) TimerEvent: {}
+[35.774958] (antidrone_turret) StdoutLine: {'line': b'[ 95%] Linking CXX executable provided_logic_test\n'}
+[35.839369] (-) TimerEvent: {}
+[35.939891] (-) TimerEvent: {}
+[36.040330] (-) TimerEvent: {}
+[36.140784] (-) TimerEvent: {}
+[36.241467] (-) TimerEvent: {}
+[36.262486] (antidrone_turret) StdoutLine: {'line': b'[ 95%] Built target provided_logic_test\n'}
+[36.341694] (-) TimerEvent: {}
+[36.443431] (-) TimerEvent: {}
+[36.543826] (-) TimerEvent: {}
+[36.644175] (-) TimerEvent: {}
+[36.744537] (-) TimerEvent: {}
+[36.845061] (-) TimerEvent: {}
+[36.945559] (-) TimerEvent: {}
+[37.046012] (-) TimerEvent: {}
+[37.146476] (-) TimerEvent: {}
+[37.246820] (-) TimerEvent: {}
+[37.347304] (-) TimerEvent: {}
+[37.447799] (-) TimerEvent: {}
+[37.548175] (-) TimerEvent: {}
+[37.648523] (-) TimerEvent: {}
+[37.748901] (-) TimerEvent: {}
+[37.849303] (-) TimerEvent: {}
+[37.949697] (-) TimerEvent: {}
+[38.050080] (-) TimerEvent: {}
+[38.150470] (-) TimerEvent: {}
+[38.251032] (-) TimerEvent: {}
+[38.351495] (-) TimerEvent: {}
+[38.451882] (-) TimerEvent: {}
+[38.552284] (-) TimerEvent: {}
+[38.652602] (-) TimerEvent: {}
+[38.752910] (-) TimerEvent: {}
+[38.853250] (-) TimerEvent: {}
+[38.953640] (-) TimerEvent: {}
+[39.054030] (-) TimerEvent: {}
+[39.154402] (-) TimerEvent: {}
+[39.254836] (-) TimerEvent: {}
+[39.355153] (-) TimerEvent: {}
+[39.455557] (-) TimerEvent: {}
+[39.555962] (-) TimerEvent: {}
+[39.663256] (-) TimerEvent: {}
+[39.763571] (-) TimerEvent: {}
+[39.863921] (-) TimerEvent: {}
+[39.964349] (-) TimerEvent: {}
+[40.064880] (-) TimerEvent: {}
+[40.165333] (-) TimerEvent: {}
+[40.265654] (-) TimerEvent: {}
+[40.365977] (-) TimerEvent: {}
+[40.466364] (-) TimerEvent: {}
+[40.566674] (-) TimerEvent: {}
+[40.666939] (-) TimerEvent: {}
+[40.767398] (-) TimerEvent: {}
+[40.867810] (-) TimerEvent: {}
+[40.968130] (-) TimerEvent: {}
+[41.068454] (-) TimerEvent: {}
+[41.168801] (-) TimerEvent: {}
+[41.269154] (-) TimerEvent: {}
+[41.369550] (-) TimerEvent: {}
+[41.469882] (-) TimerEvent: {}
+[41.570246] (-) TimerEvent: {}
+[41.670660] (-) TimerEvent: {}
+[41.771031] (-) TimerEvent: {}
+[41.773737] (antidrone_turret) StdoutLine: {'line': b'[ 96%] Linking CXX executable actuator_node\n'}
+[41.871261] (-) TimerEvent: {}
+[41.971690] (-) TimerEvent: {}
+[42.072019] (-) TimerEvent: {}
+[42.172458] (-) TimerEvent: {}
+[42.272934] (-) TimerEvent: {}
+[42.373337] (-) TimerEvent: {}
+[42.473777] (-) TimerEvent: {}
+[42.526524] (antidrone_turret) StdoutLine: {'line': b'[ 96%] Built target actuator_node\n'}
+[42.574039] (-) TimerEvent: {}
+[42.674387] (-) TimerEvent: {}
+[42.774727] (-) TimerEvent: {}
+[42.875025] (-) TimerEvent: {}
+[42.975324] (-) TimerEvent: {}
+[43.075723] (-) TimerEvent: {}
+[43.176050] (-) TimerEvent: {}
+[43.276776] (-) TimerEvent: {}
+[43.377224] (-) TimerEvent: {}
+[43.477679] (-) TimerEvent: {}
+[43.578015] (-) TimerEvent: {}
+[43.678663] (-) TimerEvent: {}
+[43.779075] (-) TimerEvent: {}
+[43.879410] (-) TimerEvent: {}
+[43.979854] (-) TimerEvent: {}
+[44.080246] (-) TimerEvent: {}
+[44.180745] (-) TimerEvent: {}
+[44.281181] (-) TimerEvent: {}
+[44.381558] (-) TimerEvent: {}
+[44.481922] (-) TimerEvent: {}
+[44.582301] (-) TimerEvent: {}
+[44.682737] (-) TimerEvent: {}
+[44.783078] (-) TimerEvent: {}
+[44.883473] (-) TimerEvent: {}
+[44.983915] (-) TimerEvent: {}
+[45.084296] (-) TimerEvent: {}
+[45.184665] (-) TimerEvent: {}
+[45.284989] (-) TimerEvent: {}
+[45.385295] (-) TimerEvent: {}
+[45.485600] (-) TimerEvent: {}
+[45.585903] (-) TimerEvent: {}
+[45.686241] (-) TimerEvent: {}
+[45.786544] (-) TimerEvent: {}
+[45.886869] (-) TimerEvent: {}
+[45.987260] (-) TimerEvent: {}
+[46.087694] (-) TimerEvent: {}
+[46.188066] (-) TimerEvent: {}
+[46.288459] (-) TimerEvent: {}
+[46.388803] (-) TimerEvent: {}
+[46.489185] (-) TimerEvent: {}
+[46.589698] (-) TimerEvent: {}
+[46.690093] (-) TimerEvent: {}
+[46.790432] (-) TimerEvent: {}
+[46.890730] (-) TimerEvent: {}
+[46.991034] (-) TimerEvent: {}
+[47.091498] (-) TimerEvent: {}
+[47.191863] (-) TimerEvent: {}
+[47.292219] (-) TimerEvent: {}
+[47.392594] (-) TimerEvent: {}
+[47.492943] (-) TimerEvent: {}
+[47.575363] (antidrone_turret) StdoutLine: {'line': b'[ 97%] Linking CXX executable yaw_servo_driver_node\n'}
+[47.593239] (-) TimerEvent: {}
+[47.693786] (-) TimerEvent: {}
+[47.794280] (-) TimerEvent: {}
+[47.894935] (-) TimerEvent: {}
+[47.995305] (-) TimerEvent: {}
+[48.095730] (-) TimerEvent: {}
+[48.196164] (-) TimerEvent: {}
+[48.296539] (-) TimerEvent: {}
+[48.397060] (-) TimerEvent: {}
+[48.497639] (-) TimerEvent: {}
+[48.590714] (antidrone_turret) StdoutLine: {'line': b'[ 97%] Built target yaw_servo_driver_node\n'}
+[48.597778] (-) TimerEvent: {}
+[48.608272] (antidrone_turret) StdoutLine: {'line': b'[ 98%] Linking CXX executable gimbal_driver_node\n'}
+[48.697929] (-) TimerEvent: {}
+[48.798305] (-) TimerEvent: {}
+[48.898599] (-) TimerEvent: {}
+[48.998956] (-) TimerEvent: {}
+[49.099303] (-) TimerEvent: {}
+[49.199624] (-) TimerEvent: {}
+[49.299968] (-) TimerEvent: {}
+[49.400322] (-) TimerEvent: {}
+[49.500714] (-) TimerEvent: {}
+[49.560488] (antidrone_turret) StdoutLine: {'line': b'[ 98%] Built target gimbal_driver_node\n'}
+[49.600867] (-) TimerEvent: {}
+[49.701199] (-) TimerEvent: {}
+[49.801629] (-) TimerEvent: {}
+[49.901986] (-) TimerEvent: {}
+[50.002291] (-) TimerEvent: {}
+[50.102619] (-) TimerEvent: {}
+[50.202933] (-) TimerEvent: {}
+[50.303251] (-) TimerEvent: {}
+[50.403557] (-) TimerEvent: {}
+[50.503933] (-) TimerEvent: {}
+[50.604252] (-) TimerEvent: {}
+[50.704643] (-) TimerEvent: {}
+[50.805007] (-) TimerEvent: {}
+[50.905384] (-) TimerEvent: {}
+[51.005866] (-) TimerEvent: {}
+[51.106314] (-) TimerEvent: {}
+[51.206711] (-) TimerEvent: {}
+[51.307014] (-) TimerEvent: {}
+[51.407310] (-) TimerEvent: {}
+[51.507656] (-) TimerEvent: {}
+[51.607958] (-) TimerEvent: {}
+[51.708254] (-) TimerEvent: {}
+[51.808594] (-) TimerEvent: {}
+[51.908953] (-) TimerEvent: {}
+[52.009506] (-) TimerEvent: {}
+[52.109971] (-) TimerEvent: {}
+[52.210351] (-) TimerEvent: {}
+[52.310783] (-) TimerEvent: {}
+[52.341602] (antidrone_turret) StdoutLine: {'line': b'[ 99%] Linking CXX executable target_track_publisher_node\n'}
+[52.410990] (-) TimerEvent: {}
+[52.511341] (-) TimerEvent: {}
+[52.611734] (-) TimerEvent: {}
+[52.712248] (-) TimerEvent: {}
+[52.812722] (-) TimerEvent: {}
+[52.913179] (-) TimerEvent: {}
+[53.013656] (-) TimerEvent: {}
+[53.114189] (-) TimerEvent: {}
+[53.126492] (antidrone_turret) StdoutLine: {'line': b'[ 99%] Built target target_track_publisher_node\n'}
+[53.214391] (-) TimerEvent: {}
+[53.314777] (-) TimerEvent: {}
+[53.415131] (-) TimerEvent: {}
+[53.515558] (-) TimerEvent: {}
+[53.615871] (-) TimerEvent: {}
+[53.716223] (-) TimerEvent: {}
+[53.816656] (-) TimerEvent: {}
+[53.916978] (-) TimerEvent: {}
+[54.017277] (-) TimerEvent: {}
+[54.117626] (-) TimerEvent: {}
+[54.217905] (-) TimerEvent: {}
+[54.318217] (-) TimerEvent: {}
+[54.418529] (-) TimerEvent: {}
+[54.518881] (-) TimerEvent: {}
+[54.619208] (-) TimerEvent: {}
+[54.719668] (-) TimerEvent: {}
+[54.820072] (-) TimerEvent: {}
+[54.920393] (-) TimerEvent: {}
+[55.020903] (-) TimerEvent: {}
+[55.121219] (-) TimerEvent: {}
+[55.221523] (-) TimerEvent: {}
+[55.321874] (-) TimerEvent: {}
+[55.422245] (-) TimerEvent: {}
+[55.522543] (-) TimerEvent: {}
+[55.622979] (-) TimerEvent: {}
+[55.723267] (-) TimerEvent: {}
+[55.823595] (-) TimerEvent: {}
+[55.923937] (-) TimerEvent: {}
+[56.024318] (-) TimerEvent: {}
+[56.124637] (-) TimerEvent: {}
+[56.225004] (-) TimerEvent: {}
+[56.325331] (-) TimerEvent: {}
+[56.425864] (-) TimerEvent: {}
+[56.526198] (-) TimerEvent: {}
+[56.626626] (-) TimerEvent: {}
+[56.727038] (-) TimerEvent: {}
+[56.827557] (-) TimerEvent: {}
+[56.927996] (-) TimerEvent: {}
+[57.028334] (-) TimerEvent: {}
+[57.128839] (-) TimerEvent: {}
+[57.229280] (-) TimerEvent: {}
+[57.329731] (-) TimerEvent: {}
+[57.430016] (-) TimerEvent: {}
+[57.530398] (-) TimerEvent: {}
+[57.630754] (-) TimerEvent: {}
+[57.731114] (-) TimerEvent: {}
+[57.831434] (-) TimerEvent: {}
+[57.931720] (-) TimerEvent: {}
+[58.032067] (-) TimerEvent: {}
+[58.132361] (-) TimerEvent: {}
+[58.232669] (-) TimerEvent: {}
+[58.332976] (-) TimerEvent: {}
+[58.433408] (-) TimerEvent: {}
+[58.533736] (-) TimerEvent: {}
+[58.634055] (-) TimerEvent: {}
+[58.734368] (-) TimerEvent: {}
+[58.834813] (-) TimerEvent: {}
+[58.935170] (-) TimerEvent: {}
+[59.035575] (-) TimerEvent: {}
+[59.135899] (-) TimerEvent: {}
+[59.236259] (-) TimerEvent: {}
+[59.336671] (-) TimerEvent: {}
+[59.437001] (-) TimerEvent: {}
+[59.537447] (-) TimerEvent: {}
+[59.637796] (-) TimerEvent: {}
+[59.738083] (-) TimerEvent: {}
+[59.838410] (-) TimerEvent: {}
+[59.938784] (-) TimerEvent: {}
+[60.039188] (-) TimerEvent: {}
+[60.139799] (-) TimerEvent: {}
+[60.240152] (-) TimerEvent: {}
+[60.340568] (-) TimerEvent: {}
+[60.440934] (-) TimerEvent: {}
+[60.541288] (-) TimerEvent: {}
+[60.641601] (-) TimerEvent: {}
+[60.742013] (-) TimerEvent: {}
+[60.843446] (-) TimerEvent: {}
+[60.943931] (-) TimerEvent: {}
+[61.044665] (-) TimerEvent: {}
+[61.145308] (-) TimerEvent: {}
+[61.245827] (-) TimerEvent: {}
+[61.346321] (-) TimerEvent: {}
+[61.446674] (-) TimerEvent: {}
+[61.546981] (-) TimerEvent: {}
+[61.647571] (-) TimerEvent: {}
+[61.748019] (-) TimerEvent: {}
+[61.848370] (-) TimerEvent: {}
+[61.948728] (-) TimerEvent: {}
+[61.964378] (antidrone_turret) StdoutLine: {'line': b'[100%] Linking CXX executable turret_controller_node\n'}
+[62.048902] (-) TimerEvent: {}
+[62.149233] (-) TimerEvent: {}
+[62.249560] (-) TimerEvent: {}
+[62.349907] (-) TimerEvent: {}
+[62.450273] (-) TimerEvent: {}
+[62.550618] (-) TimerEvent: {}
+[62.650952] (-) TimerEvent: {}
+[62.751439] (-) TimerEvent: {}
+[62.851776] (-) TimerEvent: {}
+[62.952240] (-) TimerEvent: {}
+[63.052605] (-) TimerEvent: {}
+[63.141580] (antidrone_turret) StdoutLine: {'line': b'[100%] Built target turret_controller_node\n'}
+[63.152812] (-) TimerEvent: {}
+[63.180711] (antidrone_turret) CommandEnded: {'returncode': 0}
+[63.182683] (antidrone_turret) JobProgress: {'identifier': 'antidrone_turret', 'progress': 'install'}
+[63.209839] (antidrone_turret) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret'], 'cwd': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/oleg', 'CURSOR_EXTENSION_HOST_ROLE': 'agent-exec', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'USER': 'oleg', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/cursor/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'CURSOR_RIPGREP_PATH': '/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oleg', 'CHROME_DESKTOP': 'cursor.desktop', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-bf39dac9-3.15-main.sock', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CURSOR_WORKSPACE_LABEL': 'cpp_miltech', 'SYSTEMD_EXEC_PID': '3435', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oleg', 'FORCE_COLOR': '0', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'CURSOR_LAYOUT': 'unifiedAgent', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oleg', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/oleg/.local/bin:/home/oleg/go/bin:/usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin:/home/oleg/go/bin:/home/oleg/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin:/home/oleg/.local/bin', 'SESSION_MANAGER': 'local/olegK:@/tmp/.ICE-unix/3402,unix/olegK:/tmp/.ICE-unix/3402', 'XDG_MENU_PREFIX': 'gnome-', 'VSCODE_PROCESS_TITLE': 'extension-host (agent-exec) cpp_miltech [2-10]', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0b7f897e_8c9c_4eab_ad74_cae25498d2c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'AGENT_TRANSCRIPTS': '/home/oleg/.cursor/projects/home-oleg-work-rd-cpp-miltech/agent-transcripts', 'CURSOR_AGENT': '1', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SBX_CHROME_API_RQ': '1', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CURSOR_CLI_MODE': 'local', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'CURSOR_CLI': 'ELECTRON_RUN_AS_NODE=1 "/usr/share/cursor/bin/../cursor" "/usr/share/cursor/bin/../resources/app/out/cli.js"', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret', 'VSCODE_CLI': '1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'VSCODE_CODE_CACHE_PATH': '/home/oleg/.config/Cursor/CachedData/a1f686545fd0ce8917bbd2449f733551a9bce420', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CURSOR_CONVERSATION_ID': '883540af-c617-4f5a-a656-9e550c91d193', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', '__CURSOR_SANDBOX_ENV_RESTORE': "builtin unset CURSOR_CONVERSATION_ID CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS 2>/dev/null || true; builtin export CURSOR_CONVERSATION_ID='883540af-c617-4f5a-a656-9e550c91d193'", '_ZO_DOCTOR': '0', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'ELECTRON_NO_ATTACH_CONSOLE': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4258'}), 'shell': False}
+[63.237312] (antidrone_turret) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[63.239621] (antidrone_turret) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[63.240929] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/rosidl_interfaces/antidrone_turret\n'}
+[63.253023] (-) TimerEvent: {}
+[63.268611] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.json\n'}
+[63.294327] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.json\n'}
+[63.321533] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.json\n'}
+[63.347081] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.json\n'}
+[63.353215] (-) TimerEvent: {}
+[63.372475] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.json\n'}
+[63.399194] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.json\n'}
+[63.424881] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/actuator_status.h\n'}
+[63.445564] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__functions.h\n'}
+[63.453456] (-) TimerEvent: {}
+[63.470359] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__struct.h\n'}
+[63.496039] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__type_support.h\n'}
+[63.517341] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__functions.h\n'}
+[63.540386] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__struct.h\n'}
+[63.553614] (-) TimerEvent: {}
+[63.564239] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__type_support.h\n'}
+[63.588178] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__functions.h\n'}
+[63.607141] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__struct.h\n'}
+[63.633372] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__type_support.h\n'}
+[63.653004] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__functions.h\n'}
+[63.653800] (-) TimerEvent: {}
+[63.671614] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__struct.h\n'}
+[63.695164] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__type_support.h\n'}
+[63.714338] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__functions.h\n'}
+[63.735799] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__struct.h\n'}
+[63.753959] (-) TimerEvent: {}
+[63.761745] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__type_support.h\n'}
+[63.786732] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/gimbal_command.h\n'}
+[63.812941] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_generator_c__visibility_control.h\n'}
+[63.837245] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/servo_command.h\n'}
+[63.854100] (-) TimerEvent: {}
+[63.861966] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/target.h\n'}
+[63.881953] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/turret_status.h\n'}
+[63.903818] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__functions.h\n'}
+[63.926686] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__struct.h\n'}
+[63.950040] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__type_support.h\n'}
+[63.954260] (-) TimerEvent: {}
+[63.972763] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/trigger_actuator.h\n'}
+[63.993403] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/library_path.sh\n'}
+[64.015009] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/library_path.dsv\n'}
+[64.038732] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_fastrtps_c.h\n'}
+[64.054529] (-) TimerEvent: {}
+[64.064188] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_c.h\n'}
+[64.087251] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_fastrtps_c.h\n'}
+[64.110786] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_fastrtps_c.h\n'}
+[64.131650] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_fastrtps_c.h\n'}
+[64.152188] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[64.154681] (-) TimerEvent: {}
+[64.174044] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_fastrtps_c.h\n'}
+[64.194476] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_introspection_c.h\n'}
+[64.217734] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_introspection_c.h\n'}
+[64.241811] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_introspection_c.h\n'}
+[64.254844] (-) TimerEvent: {}
+[64.267157] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_introspection_c.h\n'}
+[64.287507] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_introspection_c.h\n'}
+[64.309792] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[64.329703] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_introspection_c.h\n'}
+[64.351841] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/actuator_status.hpp\n'}
+[64.355009] (-) TimerEvent: {}
+[64.379914] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__builder.hpp\n'}
+[64.405218] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__struct.hpp\n'}
+[64.426528] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__traits.hpp\n'}
+[64.446581] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__type_support.hpp\n'}
+[64.455230] (-) TimerEvent: {}
+[64.471840] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__builder.hpp\n'}
+[64.492410] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__struct.hpp\n'}
+[64.513617] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__traits.hpp\n'}
+[64.535492] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__type_support.hpp\n'}
+[64.555565] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__builder.hpp\n'}
+[64.556065] (-) TimerEvent: {}
+[64.575893] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__struct.hpp\n'}
+[64.601671] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__traits.hpp\n'}
+[64.623563] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__type_support.hpp\n'}
+[64.647792] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__builder.hpp\n'}
+[64.656262] (-) TimerEvent: {}
+[64.671210] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__struct.hpp\n'}
+[64.692015] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__traits.hpp\n'}
+[64.713521] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__type_support.hpp\n'}
+[64.734668] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__builder.hpp\n'}
+[64.753884] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__struct.hpp\n'}
+[64.756397] (-) TimerEvent: {}
+[64.776694] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__traits.hpp\n'}
+[64.802759] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__type_support.hpp\n'}
+[64.835974] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/gimbal_command.hpp\n'}
+[64.857096] (-) TimerEvent: {}
+[64.866267] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[64.902836] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/servo_command.hpp\n'}
+[64.933913] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/target.hpp\n'}
+[64.958133] (-) TimerEvent: {}
+[64.964727] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/turret_status.hpp\n'}
+[65.000571] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__builder.hpp\n'}
+[65.033145] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__struct.hpp\n'}
+[65.059902] (-) TimerEvent: {}
+[65.064735] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__traits.hpp\n'}
+[65.097048] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__type_support.hpp\n'}
+[65.126148] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/trigger_actuator.hpp\n'}
+[65.158595] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.160062] (-) TimerEvent: {}
+[65.190173] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.212566] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.232545] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.254819] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.260321] (-) TimerEvent: {}
+[65.282010] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[65.306314] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[65.331619] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.355062] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.360600] (-) TimerEvent: {}
+[65.379088] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.400378] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.421493] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.442889] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_introspection_cpp.hpp\n'}
+[65.460804] (-) TimerEvent: {}
+[65.462344] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/pythonpath.sh\n'}
+[65.486934] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/pythonpath.dsv\n'}
+[65.510455] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/PKG-INFO\n'}
+[65.532719] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/SOURCES.txt\n'}
+[65.557486] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/dependency_links.txt\n'}
+[65.560977] (-) TimerEvent: {}
+[65.583969] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/top_level.txt\n'}
+[65.607749] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/__init__.py\n'}
+[65.626182] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_c.c\n'}
+[65.649290] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[65.661262] (-) TimerEvent: {}
+[65.673974] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[65.696656] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so\n'}
+[65.724683] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so\n'}
+[65.745159] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so\n'}
+[65.761561] (-) TimerEvent: {}
+[65.770880] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/__init__.py\n'}
+[65.798510] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status.py\n'}
+[65.827212] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status_s.c\n'}
+[65.856411] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command.py\n'}
+[65.861701] (-) TimerEvent: {}
+[65.885786] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command_s.c\n'}
+[65.912557] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command.py\n'}
+[65.939113] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command_s.c\n'}
+[65.961860] (-) TimerEvent: {}
+[65.964814] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target.py\n'}
+[65.991469] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target_s.c\n'}
+[66.014204] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status.py\n'}
+[66.041181] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status_s.c\n'}
+[66.062039] (-) TimerEvent: {}
+[66.065704] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/__init__.py\n'}
+[66.094596] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator.py\n'}
+[66.119080] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator_s.c\n'}
+[66.149364] (antidrone_turret) StdoutLine: {'line': b'-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so\n'}
+[66.150152] (antidrone_turret) StdoutLine: {'line': b'-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so\n'}
+[66.150786] (antidrone_turret) StdoutLine: {'line': b'-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so\n'}
+[66.151757] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/rust_packages/antidrone_turret\n'}
+[66.162340] (-) TimerEvent: {}
+[66.175028] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/Cargo.toml\n'}
+[66.195284] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/build.rs\n'}
+[66.220112] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/lib.rs\n'}
+[66.246126] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/msg.rs\n'}
+[66.262554] (-) TimerEvent: {}
+[66.270384] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/msg/rmw.rs\n'}
+[66.297615] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/srv.rs\n'}
+[66.324597] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/srv/rmw.rs\n'}
+[66.352626] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.idl\n'}
+[66.362787] (-) TimerEvent: {}
+[66.379303] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.idl\n'}
+[66.402788] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.idl\n'}
+[66.425845] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.idl\n'}
+[66.448179] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.idl\n'}
+[66.462959] (-) TimerEvent: {}
+[66.470768] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.idl\n'}
+[66.497913] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.msg\n'}
+[66.521935] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.msg\n'}
+[66.544240] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.msg\n'}
+[66.563184] (-) TimerEvent: {}
+[66.571924] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.msg\n'}
+[66.599190] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.msg\n'}
+[66.626249] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.srv\n'}
+[66.650848] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/actuator_model.hpp\n'}
+[66.663473] (-) TimerEvent: {}
+[66.676927] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_sequence.hpp\n'}
+[66.702449] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_track_loader.hpp\n'}
+[66.729495] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_track_simulation.hpp\n'}
+[66.752852] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/turret_logic.hpp\n'}
+[66.763703] (-) TimerEvent: {}
+[66.781768] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/target_track_publisher_node\n'}
+[66.803481] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/actuator_node\n'}
+[66.830395] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/turret_controller_node\n'}
+[66.853640] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/gimbal_driver_node\n'}
+[66.863871] (-) TimerEvent: {}
+[66.880410] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/yaw_servo_driver_node\n'}
+[66.905862] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/launch/system.launch.py\n'}
+[66.926774] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/config/sequence.yaml\n'}
+[66.948063] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/approach_trigger.csv\n'}
+[66.964048] (-) TimerEvent: {}
+[66.969791] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/far_flyby_no_trigger.csv\n'}
+[66.993798] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/low_confidence_no_trigger.csv\n'}
+[67.021782] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/reload_pressure.csv\n'}
+[67.048404] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/package_run_dependencies/antidrone_turret\n'}
+[67.064320] (-) TimerEvent: {}
+[67.071099] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/parent_prefix_path/antidrone_turret\n'}
+[67.096233] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/ament_prefix_path.sh\n'}
+[67.120327] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/ament_prefix_path.dsv\n'}
+[67.148037] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/path.sh\n'}
+[67.164542] (-) TimerEvent: {}
+[67.170240] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/path.dsv\n'}
+[67.197800] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.bash\n'}
+[67.220122] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.sh\n'}
+[67.243594] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.zsh\n'}
+[67.264691] (-) TimerEvent: {}
+[67.265731] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.dsv\n'}
+[67.291883] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/package.dsv\n'}
+[67.321071] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/packages/antidrone_turret\n'}
+[67.348260] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake-extras.cmake\n'}
+[67.364846] (-) TimerEvent: {}
+[67.370962] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[67.396148] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[67.418065] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[67.441652] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[67.465012] (-) TimerEvent: {}
+[67.467642] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[67.493745] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[67.516160] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[67.541495] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turretConfig.cmake\n'}
+[67.561755] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turretConfig-version.cmake\n'}
+[67.565158] (-) TimerEvent: {}
+[67.583479] (antidrone_turret) StdoutLine: {'line': b'-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/package.xml\n'}
+[67.609193] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_c.so\n'}
+[67.611088] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_c.so" to ""\n'}
+[67.611657] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_c.so\n'}
+[67.612654] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[67.613275] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_c.so\n'}
+[67.613867] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_c.so" to ""\n'}
+[67.614222] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_c.so\n'}
+[67.614858] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_c.so" to ""\n'}
+[67.615051] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so\n'}
+[67.615622] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[67.615843] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_cpp.so\n'}
+[67.616513] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[67.616815] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_cpp.so\n'}
+[67.617169] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_cpp.so" to ""\n'}
+[67.665297] (-) TimerEvent: {}
+[67.753302] (antidrone_turret) StdoutLine: {'line': b"Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret'...\n"}
+[67.753607] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/__init__.py'...\n"}
+[67.753722] (antidrone_turret) StdoutLine: {'line': b"Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg'...\n"}
+[67.753827] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/__init__.py'...\n"}
+[67.753919] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status.py'...\n"}
+[67.754008] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command.py'...\n"}
+[67.754096] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command.py'...\n"}
+[67.754182] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target.py'...\n"}
+[67.754267] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status.py'...\n"}
+[67.754368] (antidrone_turret) StdoutLine: {'line': b"Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv'...\n"}
+[67.754470] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/__init__.py'...\n"}
+[67.754555] (antidrone_turret) StdoutLine: {'line': b"Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator.py'...\n"}
+[67.765569] (-) TimerEvent: {}
+[67.776505] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_py.so\n'}
+[67.777725] (antidrone_turret) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_py.so" to ""\n'}
+[67.778590] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cExport.cmake\n'}
+[67.779156] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cExport-noconfig.cmake\n'}
+[67.779513] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[67.779834] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[67.780334] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cExport.cmake\n'}
+[67.781208] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[67.781596] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cExport.cmake\n'}
+[67.782060] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[67.782231] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cppExport.cmake\n'}
+[67.782695] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[67.783067] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[67.783376] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[67.783546] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[67.784174] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cppExport.cmake\n'}
+[67.784676] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[67.785350] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_pyExport.cmake\n'}
+[67.785525] (antidrone_turret) StdoutLine: {'line': b'-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_pyExport-noconfig.cmake\n'}
+[67.789814] (antidrone_turret) CommandEnded: {'returncode': 0}
+[67.845114] (antidrone_turret) JobEnded: {'identifier': 'antidrone_turret', 'rc': 0}
+[67.846818] (-) EventReactorShutdown: {}

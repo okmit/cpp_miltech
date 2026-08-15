@@ -1,0 +1,403 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_auto: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (7.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/build/antidrone_turret
+[  1%] Generating Rust code for ROS interfaces
+[  3%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[  3%] Generating type hashes for ROS interfaces
+[  4%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  4%] Built target ament_cmake_python_symlink_antidrone_turret
+running egg_info
+creating antidrone_turret.egg-info
+writing antidrone_turret.egg-info/PKG-INFO
+writing dependency_links to antidrone_turret.egg-info/dependency_links.txt
+writing top-level names to antidrone_turret.egg-info/top_level.txt
+writing manifest file 'antidrone_turret.egg-info/SOURCES.txt'
+[  4%] Built target antidrone_turret__rosidl_generator_type_description
+[  5%] Generating C code for ROS interfaces
+reading manifest file 'antidrone_turret.egg-info/SOURCES.txt'
+writing manifest file 'antidrone_turret.egg-info/SOURCES.txt'
+[  5%] Built target antidrone_turret__rs
+[  6%] Generating C++ code for ROS interfaces
+[  6%] Built target ament_cmake_python_build_antidrone_turret_egg
+[  6%] Built target antidrone_turret__cpp
+[  7%] Linking CXX static library libgtest_main.a
+[  8%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__functions.c.o
+[ 10%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__functions.c.o
+[ 10%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__type_support.c.o
+[ 11%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/target__description.c.o
+[ 12%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__type_support.c.o
+[ 13%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/actuator_status__description.c.o
+[ 14%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__functions.c.o
+[ 15%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__description.c.o
+[ 16%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__description.c.o
+[ 16%] Built target gtest_main
+[ 17%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/gimbal_command__type_support.c.o
+[ 18%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__functions.c.o
+[ 19%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/servo_command__type_support.c.o
+[ 20%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__description.c.o
+[ 21%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__functions.c.o
+[ 22%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/msg/detail/turret_status__type_support.c.o
+[ 23%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__description.c.o
+[ 24%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__functions.c.o
+[ 25%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_c.dir/rosidl_generator_c/antidrone_turret/srv/detail/trigger_actuator__type_support.c.o
+[ 26%] Linking C shared library libantidrone_turret__rosidl_generator_c.so
+[ 26%] Built target antidrone_turret__rosidl_generator_c
+[ 29%] Generating C++ type support dispatch for ROS interfaces
+[ 28%] Generating C type support for eProsima Fast-RTPS
+[ 30%] Generating C introspection for ROS interfaces
+[ 30%] Generating C type support dispatch for ROS interfaces
+[ 31%] Generating C++ type support for eProsima Fast-RTPS
+[ 32%] Generating C++ introspection for ROS interfaces
+[ 33%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/actuator_status__type_support.cpp.o
+[ 33%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/turret_status__type_support.cpp.o
+[ 34%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/target__type_support.cpp.o
+[ 35%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/gimbal_command__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/msg/servo_command__type_support.cpp.o
+[ 37%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_c.dir/rosidl_typesupport_c/antidrone_turret/srv/trigger_actuator__type_support.cpp.o
+[ 38%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/target__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/actuator_status__type_support.cpp.o
+[ 40%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_c.so
+[ 41%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/gimbal_command__type_support.cpp.o
+[ 42%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/turret_status__type_support.cpp.o
+[ 43%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/target__type_support.cpp.o
+[ 44%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/msg/servo_command__type_support.cpp.o
+[ 45%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/antidrone_turret/srv/trigger_actuator__type_support.cpp.o
+[ 45%] Built target antidrone_turret__rosidl_typesupport_c
+[ 46%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/actuator_status__type_support.cpp.o
+[ 47%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/target__type_support.c.o
+[ 48%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/actuator_status__type_support.c.o
+[ 49%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/gimbal_command__type_support.c.o
+[ 49%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/servo_command__type_support.c.o
+[ 50%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/target__type_support.cpp.o
+[ 51%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/target__type_support_c.cpp.o
+[ 52%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/msg/detail/turret_status__type_support.c.o
+[ 53%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/gimbal_command__type_support.cpp.o
+[ 54%] Building C object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/antidrone_turret/srv/detail/trigger_actuator__type_support.c.o
+[ 55%] Linking C shared library libantidrone_turret__rosidl_typesupport_introspection_c.so
+[ 55%] Built target antidrone_turret__rosidl_typesupport_introspection_c
+[ 56%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/actuator_status__type_support_c.cpp.o
+[ 57%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/actuator_status__type_support.cpp.o
+[ 58%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/servo_command__type_support.cpp.o
+[ 59%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/msg/detail/turret_status__type_support.cpp.o
+[ 60%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/gimbal_command__type_support_c.cpp.o
+[ 61%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/gimbal_command__type_support.cpp.o
+[ 62%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_cpp.so
+[ 63%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/servo_command__type_support_c.cpp.o
+[ 64%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/servo_command__type_support.cpp.o
+[ 65%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/msg/detail/dds_fastrtps/turret_status__type_support.cpp.o
+[ 66%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/antidrone_turret/srv/detail/trigger_actuator__type_support.cpp.o
+[ 67%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/antidrone_turret/srv/detail/dds_fastrtps/trigger_actuator__type_support.cpp.o
+[ 67%] Built target antidrone_turret__rosidl_typesupport_cpp
+[ 68%] Building CXX object CMakeFiles/target_track_publisher_node.dir/src/target_track_publisher_node.cpp.o
+[ 69%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/msg/detail/turret_status__type_support_c.cpp.o
+[ 69%] Building CXX object CMakeFiles/actuator_node.dir/src/actuator_node.cpp.o
+[ 70%] Building CXX object CMakeFiles/antidrone_turret__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/antidrone_turret/srv/detail/trigger_actuator__type_support_c.cpp.o
+[ 71%] Building CXX object CMakeFiles/turret_controller_node.dir/src/turret_controller_node.cpp.o
+[ 72%] Building CXX object CMakeFiles/gimbal_driver_node.dir/src/gimbal_driver_node.cpp.o
+[ 73%] Building CXX object CMakeFiles/yaw_servo_driver_node.dir/src/yaw_servo_driver_node.cpp.o
+[ 74%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_introspection_cpp.so
+[ 74%] Built target antidrone_turret__rosidl_typesupport_introspection_cpp
+[ 75%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_fastrtps_c.so
+[ 76%] Linking CXX shared library libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so
+[ 76%] Built target antidrone_turret__rosidl_typesupport_fastrtps_c
+[ 76%] Built target antidrone_turret__rosidl_typesupport_fastrtps_cpp
+[ 76%] Built target antidrone_turret
+[ 77%] Generating Python code for ROS interfaces
+[ 77%] Built target antidrone_turret__py
+[ 78%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_target_s.c.o
+[ 79%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_gimbal_command_s.c.o
+[ 80%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_actuator_status_s.c.o
+[ 81%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_servo_command_s.c.o
+[ 82%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/srv/_trigger_actuator_s.c.o
+[ 83%] Building C object CMakeFiles/antidrone_turret__rosidl_generator_py.dir/rosidl_generator_py/antidrone_turret/msg/_turret_status_s.c.o
+[ 84%] Linking C shared library libantidrone_turret__rosidl_generator_py.so
+[ 84%] Built target antidrone_turret__rosidl_generator_py
+[ 85%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_c.c.o
+[ 87%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 86%] Building C object CMakeFiles/antidrone_turret_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 88%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so
+[ 89%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so
+[ 90%] Linking C shared module rosidl_generator_py/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so
+[ 90%] Built target antidrone_turret_s__rosidl_typesupport_introspection_c
+[ 90%] Built target antidrone_turret_s__rosidl_typesupport_fastrtps_c
+[ 90%] Built target antidrone_turret_s__rosidl_typesupport_c
+[ 91%] Linking CXX static library libgtest.a
+[ 91%] Built target gtest
+[ 92%] Building CXX object CMakeFiles/provided_logic_test.dir/test/provided_logic_test.cpp.o
+[ 93%] Building CXX object CMakeFiles/turret_logic_test.dir/test/turret_logic_test.cpp.o
+[ 94%] Linking CXX executable turret_logic_test
+[ 94%] Built target turret_logic_test
+[ 95%] Linking CXX executable provided_logic_test
+[ 95%] Built target provided_logic_test
+[ 96%] Linking CXX executable actuator_node
+[ 96%] Built target actuator_node
+[ 97%] Linking CXX executable yaw_servo_driver_node
+[ 97%] Built target yaw_servo_driver_node
+[ 98%] Linking CXX executable gimbal_driver_node
+[ 98%] Built target gimbal_driver_node
+[ 99%] Linking CXX executable target_track_publisher_node
+[ 99%] Built target target_track_publisher_node
+[100%] Linking CXX executable turret_controller_node
+[100%] Built target turret_controller_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/rosidl_interfaces/antidrone_turret
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.json
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/actuator_status.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/gimbal_command.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/servo_command.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/target.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/turret_status.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__functions.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__struct.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__type_support.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/trigger_actuator.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/library_path.sh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/library_path.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/actuator_status.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/gimbal_command.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/servo_command.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/target.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/turret_status.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__builder.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__struct.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__traits.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__type_support.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/trigger_actuator.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/actuator_status__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/gimbal_command__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/servo_command__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/target__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/msg/detail/turret_status__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/srv/detail/trigger_actuator__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/pythonpath.sh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/pythonpath.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret-0.1.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/__init__.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/_antidrone_turret_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/__init__.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status_s.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command_s.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command_s.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target_s.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status_s.c
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/__init__.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator_s.c
+-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/antidrone_turret_s__rosidl_typesupport_c.so
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/rust_packages/antidrone_turret
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/Cargo.toml
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/build.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/lib.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/msg.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/msg/rmw.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/srv.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/rust/src/srv/rmw.rs
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.idl
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/Target.msg
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ActuatorStatus.msg
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/GimbalCommand.msg
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/ServoCommand.msg
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/msg/TurretStatus.msg
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/srv/TriggerActuator.srv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/actuator_model.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_sequence.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_track_loader.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/target_track_simulation.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/include/antidrone_turret/antidrone_turret/turret_logic.hpp
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/target_track_publisher_node
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/actuator_node
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/turret_controller_node
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/gimbal_driver_node
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/antidrone_turret/yaw_servo_driver_node
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/launch/system.launch.py
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/config/sequence.yaml
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/approach_trigger.csv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/far_flyby_no_trigger.csv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/low_confidence_no_trigger.csv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/tracks/reload_pressure.csv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/package_run_dependencies/antidrone_turret
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/parent_prefix_path/antidrone_turret
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/ament_prefix_path.sh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/ament_prefix_path.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/path.sh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/environment/path.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.bash
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.sh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.zsh
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/local_setup.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/package.dsv
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/ament_index/resource_index/packages/antidrone_turret
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turretConfig.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turretConfig-version.cmake
+-- Symlinking: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/package.xml
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_c.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_c.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_typesupport_cpp.so" to ""
+Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/__init__.py'...
+Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/__init__.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_actuator_status.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_gimbal_command.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_servo_command.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_target.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/msg/_turret_status.py'...
+Listing '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/__init__.py'...
+Compiling '/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/python3.12/site-packages/antidrone_turret/srv/_trigger_actuator.py'...
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/lib/libantidrone_turret__rosidl_generator_py.so" to ""
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_cppExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/antidrone_turret__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_pyExport.cmake
+-- Installing: /home/oleg/work/rd/cpp_miltech/homework_13/robot_ws/install/antidrone_turret/share/antidrone_turret/cmake/export_antidrone_turret__rosidl_generator_pyExport-noconfig.cmake
