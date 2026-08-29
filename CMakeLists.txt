@@ -28,6 +28,7 @@ add_subdirectory(homework_11)
 add_subdirectory(homework_15)
 add_subdirectory(homework_16)
 add_subdirectory(homework_17)
+add_subdirectory(homework_18)
 
 # Demo-код для заняття 2.4: локальне і віддалене відлагодження через GDB.
 add_subdirectory(demos/lesson_2_4/debug_probe)
